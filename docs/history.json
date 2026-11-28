@@ -35,7 +35,7 @@
     "ді міте",
     "ді Ке́рвохе"
   ],
-  "last_updated": "2026-11-28T15:24:27.371147",
+  "last_updated": "2026-11-28T17:10:00.569483",
   "history": [
     {
       "date": "2026-10-13",
@@ -1496,6 +1496,12 @@
       "word": "die Kehrwoche",
       "translation": "тиждень прибирання під'їзду",
       "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
+    },
+    {
+      "date": "2026-11-28 17:10",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin in Eile.",
+      "translation": "Я поспішаю."
     }
   ],
   "used_phrases": [
@@ -1529,7 +1535,8 @@
     "Ich halte dich auf dem Laufenden!",
     "Ich bin gleich da!",
     "Einen Moment bitte!",
-    "Ich bin gleich wieder da!"
+    "Ich bin gleich wieder da!",
+    "Ich bin in Eile."
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

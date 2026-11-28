@@ -35,7 +35,7 @@
     "ді міте",
     "ді Ке́рвохе"
   ],
-  "last_updated": "2026-11-28T17:10:00.569483",
+  "last_updated": "2026-11-28T18:43:14.903309",
   "history": [
     {
       "date": "2026-10-13",
@@ -1502,6 +1502,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ich bin in Eile.",
       "translation": "Я поспішаю."
+    },
+    {
+      "date": "2026-11-28 18:43",
+      "type": "mistake",
+      "topic": "«Сумніватися» у чомусь: zweifeln vs. zweifeln an",
+      "correct_phrase": "✅ Ich zweifle an dieser Information."
     }
   ],
   "used_phrases": [
@@ -1662,7 +1668,8 @@
     "«Рахунок» у ресторані: Rechnung чи Zahlkarte?",
     "«Подобатися» зовні чи «бути до смаку»: gefallen vs schmecken",
     "«Будувати плани» чи «робити плани»: planen vs. Pläne machen",
-    "«Грати» на музичному інструменті: spielen vs. spielen auf"
+    "«Грати» на музичному інструменті: spielen vs. spielen auf",
+    "«Сумніватися» у чомусь: zweifeln vs. zweifeln an"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

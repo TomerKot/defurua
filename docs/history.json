@@ -35,7 +35,7 @@
     "ді міте",
     "ді Ке́рвохе"
   ],
-  "last_updated": "2026-11-28T18:43:14.903309",
+  "last_updated": "2026-11-28T21:12:43.097728",
   "history": [
     {
       "date": "2026-10-13",
@@ -1508,6 +1508,12 @@
       "type": "mistake",
       "topic": "«Сумніватися» у чомусь: zweifeln vs. zweifeln an",
       "correct_phrase": "✅ Ich zweifle an dieser Information."
+    },
+    {
+      "date": "2026-11-28 21:12",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

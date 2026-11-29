@@ -36,7 +36,7 @@
     "ді Ке́рвохе",
     "die Fahrkarte"
   ],
-  "last_updated": "2026-11-29T19:03:24.339169",
+  "last_updated": "2026-11-29T21:25:30.785695",
   "history": [
     {
       "date": "2026-10-13",
@@ -1540,6 +1540,12 @@
       "type": "mistake",
       "topic": "«Повернутися» додому: zurückkommen чи zurückkehren?",
       "correct_phrase": "✅ Ich komme nach Hause zurück."
+    },
+    {
+      "date": "2026-11-29 21:25",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

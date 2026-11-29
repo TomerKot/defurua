@@ -36,7 +36,7 @@
     "ді Ке́рвохе",
     "die Fahrkarte"
   ],
-  "last_updated": "2026-11-29T21:25:30.785695",
+  "last_updated": "2026-11-29T22:37:35.204820",
   "history": [
     {
       "date": "2026-10-13",
@@ -1546,6 +1546,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-11-29 22:37",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про відсутність заборгованості з податків / Unbedenklichkeitsbescheinigung anfordern",
+      "situation": "Використовується для звернення до податкової інспекції з метою отримання довідки, яка підтверджує відсутність податкових боргів."
     }
   ],
   "used_phrases": [
@@ -1670,7 +1676,8 @@
     "Запит на отримання довідки про зареєстроване місце проживання / Meldebescheinigung",
     "Запит на отримання довідки про відсутність судимості / Führungszeugnis",
     "Запит на розстрочення боргу за оренду квартири / Ratenzahlungsvereinbarung für Mietrückstände",
-    "Запит на отримання довідки про професійну кваліфікацію / Anerkennungsbescheinigung anfordern"
+    "Запит на отримання довідки про професійну кваліфікацію / Anerkennungsbescheinigung anfordern",
+    "Запит на отримання довідки про відсутність заборгованості з податків / Unbedenklichkeitsbescheinigung anfordern"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

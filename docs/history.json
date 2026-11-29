@@ -33,9 +33,10 @@
     "der Antrag",
     "null Bock haben",
     "ді міте",
-    "ді Ке́рвохе"
+    "ді Ке́рвохе",
+    "die Fahrkarte"
   ],
-  "last_updated": "2026-11-28T22:27:16.773014",
+  "last_updated": "2026-11-29T15:26:30.190273",
   "history": [
     {
       "date": "2026-10-13",
@@ -1520,6 +1521,13 @@
       "type": "musterbrief",
       "topic": "Запит на отримання довідки про професійну кваліфікацію / Anerkennungsbescheinigung anfordern",
       "situation": "Цей лист використовується для офіційного запиту до відповідного відомства щодо статусу або підтвердження визнання вашої іноземної професійної кваліфікації в Німеччині."
+    },
+    {
+      "date": "2026-11-29 15:26",
+      "type": "morning_word",
+      "word": "die Fahrkarte (-n)",
+      "translation": "квиток",
+      "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
     }
   ],
   "used_phrases": [

@@ -36,7 +36,7 @@
     "ді Ке́рвохе",
     "die Fahrkarte"
   ],
-  "last_updated": "2026-11-29T15:26:30.190273",
+  "last_updated": "2026-11-29T17:09:08.414747",
   "history": [
     {
       "date": "2026-10-13",
@@ -1528,6 +1528,12 @@
       "word": "die Fahrkarte (-n)",
       "translation": "квиток",
       "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
+    },
+    {
+      "date": "2026-11-29 17:09",
+      "type": "afternoon_phrase",
+      "phrase": "Keine Ursache!",
+      "translation": "Ні за що! / Нема за що!"
     }
   ],
   "used_phrases": [
@@ -1562,7 +1568,8 @@
     "Ich bin gleich da!",
     "Einen Moment bitte!",
     "Ich bin gleich wieder da!",
-    "Ich bin in Eile."
+    "Ich bin in Eile.",
+    "Keine Ursache!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

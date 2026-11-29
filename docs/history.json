@@ -36,7 +36,7 @@
     "ді Ке́рвохе",
     "die Fahrkarte"
   ],
-  "last_updated": "2026-11-29T17:09:08.414747",
+  "last_updated": "2026-11-29T19:03:24.339169",
   "history": [
     {
       "date": "2026-10-13",
@@ -1534,6 +1534,12 @@
       "type": "afternoon_phrase",
       "phrase": "Keine Ursache!",
       "translation": "Ні за що! / Нема за що!"
+    },
+    {
+      "date": "2026-11-29 19:03",
+      "type": "mistake",
+      "topic": "«Повернутися» додому: zurückkommen чи zurückkehren?",
+      "correct_phrase": "✅ Ich komme nach Hause zurück."
     }
   ],
   "used_phrases": [
@@ -1697,7 +1703,8 @@
     "«Подобатися» зовні чи «бути до смаку»: gefallen vs schmecken",
     "«Будувати плани» чи «робити плани»: planen vs. Pläne machen",
     "«Грати» на музичному інструменті: spielen vs. spielen auf",
-    "«Сумніватися» у чомусь: zweifeln vs. zweifeln an"
+    "«Сумніватися» у чомусь: zweifeln vs. zweifeln an",
+    "«Повернутися» додому: zurückkommen чи zurückkehren?"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

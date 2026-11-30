@@ -34,9 +34,10 @@
     "null Bock haben",
     "ді міте",
     "ді Ке́рвохе",
-    "die Fahrkarte"
+    "die Fahrkarte",
+    "ді Бєкерай"
   ],
-  "last_updated": "2026-11-30T00:42:58.373515",
+  "last_updated": "2026-11-30T18:58:34.671837",
   "history": [
     {
       "date": "2026-10-13",
@@ -1558,6 +1559,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Як правильно сказати німецькою: «комунальні послуги» (опалення, вода тощо)?",
       "topic": "Побут у Німеччині: оренда квартири"
+    },
+    {
+      "date": "2026-11-30 18:58",
+      "type": "morning_word",
+      "word": "die Bäckerei, -en",
+      "translation": "пекарня",
+      "rubric": "Побут та щоденне життя (Alltag)"
     }
   ],
   "used_phrases": [

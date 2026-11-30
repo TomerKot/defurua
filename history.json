@@ -37,7 +37,7 @@
     "die Fahrkarte",
     "ді Бєкерай"
   ],
-  "last_updated": "2026-11-30T18:58:34.671837",
+  "last_updated": "2026-11-30T21:39:23.116757",
   "history": [
     {
       "date": "2026-10-13",
@@ -1566,6 +1566,12 @@
       "word": "die Bäckerei, -en",
       "translation": "пекарня",
       "rubric": "Побут та щоденне життя (Alltag)"
+    },
+    {
+      "date": "2026-11-30 21:39",
+      "type": "afternoon_phrase",
+      "phrase": "Keine Ahnung!",
+      "translation": "ПӘНЯ НЕ МАЮ! / ЖОДНОЇ ІДЕЇ!"
     }
   ],
   "used_phrases": [
@@ -1601,7 +1607,8 @@
     "Einen Moment bitte!",
     "Ich bin gleich wieder da!",
     "Ich bin in Eile.",
-    "Keine Ursache!"
+    "Keine Ursache!",
+    "Keine Ahnung!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

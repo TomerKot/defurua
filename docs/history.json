@@ -37,7 +37,7 @@
     "die Fahrkarte",
     "ді Бєкерай"
   ],
-  "last_updated": "2026-11-30T21:39:23.116757",
+  "last_updated": "2026-11-30T23:57:32.539780",
   "history": [
     {
       "date": "2026-10-13",
@@ -1572,6 +1572,12 @@
       "type": "afternoon_phrase",
       "phrase": "Keine Ahnung!",
       "translation": "ПӘНЯ НЕ МАЮ! / ЖОДНОЇ ІДЕЇ!"
+    },
+    {
+      "date": "2026-11-30 23:57",
+      "type": "mistake",
+      "topic": "«Запобігати» чомусь: verhüten чи vorbeugen?",
+      "correct_phrase": "✅ Ich will dieser Krankheit vorbeugen."
     }
   ],
   "used_phrases": [
@@ -1739,7 +1745,8 @@
     "«Будувати плани» чи «робити плани»: planen vs. Pläne machen",
     "«Грати» на музичному інструменті: spielen vs. spielen auf",
     "«Сумніватися» у чомусь: zweifeln vs. zweifeln an",
-    "«Повернутися» додому: zurückkommen чи zurückkehren?"
+    "«Повернутися» додому: zurückkommen чи zurückkehren?",
+    "«Запобігати» чомусь: verhüten чи vorbeugen?"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

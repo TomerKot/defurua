@@ -37,7 +37,7 @@
     "die Fahrkarte",
     "ді Бєкерай"
   ],
-  "last_updated": "2026-11-30T23:57:32.539780",
+  "last_updated": "2026-12-01T04:05:59.117061",
   "history": [
     {
       "date": "2026-10-13",
@@ -1578,6 +1578,12 @@
       "type": "mistake",
       "topic": "«Запобігати» чомусь: verhüten чи vorbeugen?",
       "correct_phrase": "✅ Ich will dieser Krankheit vorbeugen."
+    },
+    {
+      "date": "2026-12-01 04:05",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

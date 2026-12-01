@@ -37,7 +37,7 @@
     "die Fahrkarte",
     "ді Бєкерай"
   ],
-  "last_updated": "2026-12-01T04:05:59.117061",
+  "last_updated": "2026-12-01T06:39:41.367433",
   "history": [
     {
       "date": "2026-10-13",
@@ -1584,6 +1584,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-12-01 06:39",
+      "type": "musterbrief",
+      "topic": "Запит на розстрочення боргу за ветеринарні послуги / Ratenzahlungsvereinbarung beim Tierarzt",
+      "situation": "Використовується у разі неможливості одноразово сплатити великий рахунок за лікування домашньої тварини."
     }
   ],
   "used_phrases": [
@@ -1711,7 +1717,8 @@
     "Запит на отримання довідки про відсутність судимості / Führungszeugnis",
     "Запит на розстрочення боргу за оренду квартири / Ratenzahlungsvereinbarung für Mietrückstände",
     "Запит на отримання довідки про професійну кваліфікацію / Anerkennungsbescheinigung anfordern",
-    "Запит на отримання довідки про відсутність заборгованості з податків / Unbedenklichkeitsbescheinigung anfordern"
+    "Запит на отримання довідки про відсутність заборгованості з податків / Unbedenklichkeitsbescheinigung anfordern",
+    "Запит на розстрочення боргу за ветеринарні послуги / Ratenzahlungsvereinbarung beim Tierarzt"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

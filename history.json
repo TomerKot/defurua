@@ -38,7 +38,7 @@
     "ді Бєкерай",
     "ді Гегалтсабрехнунґ"
   ],
-  "last_updated": "2026-12-02T11:57:07.690018",
+  "last_updated": "2026-12-02T13:45:47.750078",
   "history": [
     {
       "date": "2026-10-13",
@@ -1622,6 +1622,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Купівля хліба та смаколиків на сніданок"
+    },
+    {
+      "date": "2026-12-02 13:45",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про заробітну плату для надання до відомства / Lohnbescheinigung anfordern",
+      "situation": "Використовується для звернення до роботодавця з вимогою надати довідку про доходи, необхідну для оформлення соціальних виплат або житлової субсидії (Wohngeld)."
     }
   ],
   "used_phrases": [
@@ -1752,7 +1758,8 @@
     "Запит на розстрочення боргу за оренду квартири / Ratenzahlungsvereinbarung für Mietrückstände",
     "Запит на отримання довідки про професійну кваліфікацію / Anerkennungsbescheinigung anfordern",
     "Запит на отримання довідки про відсутність заборгованості з податків / Unbedenklichkeitsbescheinigung anfordern",
-    "Запит на розстрочення боргу за ветеринарні послуги / Ratenzahlungsvereinbarung beim Tierarzt"
+    "Запит на розстрочення боргу за ветеринарні послуги / Ratenzahlungsvereinbarung beim Tierarzt",
+    "Запит на отримання довідки про заробітну плату для надання до відомства / Lohnbescheinigung anfordern"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

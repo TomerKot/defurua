@@ -35,9 +35,10 @@
     "ді міте",
     "ді Ке́рвохе",
     "die Fahrkarte",
-    "ді Бєкерай"
+    "ді Бєкерай",
+    "ді Гегалтсабрехнунґ"
   ],
-  "last_updated": "2026-12-01T08:42:50.535899",
+  "last_updated": "2026-12-02T02:02:01.934647",
   "history": [
     {
       "date": "2026-10-13",
@@ -1596,6 +1597,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Яке із цих речень побудоване правильно?",
       "topic": "Дієслова з часткою zu у Präteritum"
+    },
+    {
+      "date": "2026-12-02 02:02",
+      "type": "morning_word",
+      "word": "die Gehaltsabrechnung, -en",
+      "translation": "розрахунковий лист (заробітної плати)",
+      "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
     }
   ],
   "used_phrases": [

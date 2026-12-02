@@ -38,7 +38,7 @@
     "ді Бєкерай",
     "ді Гегалтсабрехнунґ"
   ],
-  "last_updated": "2026-12-02T02:02:01.934647",
+  "last_updated": "2026-12-02T06:05:52.806069",
   "history": [
     {
       "date": "2026-10-13",
@@ -1604,6 +1604,12 @@
       "word": "die Gehaltsabrechnung, -en",
       "translation": "розрахунковий лист (заробітної плати)",
       "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
+    },
+    {
+      "date": "2026-12-02 06:05",
+      "type": "afternoon_phrase",
+      "phrase": "Wie geht es dir?",
+      "translation": "Як твої справи?"
     }
   ],
   "used_phrases": [
@@ -1640,7 +1646,8 @@
     "Ich bin gleich wieder da!",
     "Ich bin in Eile.",
     "Keine Ursache!",
-    "Keine Ahnung!"
+    "Keine Ahnung!",
+    "Wie geht es dir?"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

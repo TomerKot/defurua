@@ -38,7 +38,7 @@
     "ді Бєкерай",
     "ді Гегалтсабрехнунґ"
   ],
-  "last_updated": "2026-12-02T08:35:00.016240",
+  "last_updated": "2026-12-02T11:57:07.690018",
   "history": [
     {
       "date": "2026-10-13",
@@ -1616,6 +1616,12 @@
       "type": "mistake",
       "topic": "«Думати» про когось: anlegen vs. denken an",
       "correct_phrase": "✅ Ich denke an meinen Freund."
+    },
+    {
+      "date": "2026-12-02 11:57",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Купівля хліба та смаколиків на сніданок"
     }
   ],
   "used_phrases": [

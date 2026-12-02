@@ -38,7 +38,7 @@
     "ді Бєкерай",
     "ді Гегалтсабрехнунґ"
   ],
-  "last_updated": "2026-12-02T06:05:52.806069",
+  "last_updated": "2026-12-02T08:35:00.016240",
   "history": [
     {
       "date": "2026-10-13",
@@ -1610,6 +1610,12 @@
       "type": "afternoon_phrase",
       "phrase": "Wie geht es dir?",
       "translation": "Як твої справи?"
+    },
+    {
+      "date": "2026-12-02 08:35",
+      "type": "mistake",
+      "topic": "«Думати» про когось: anlegen vs. denken an",
+      "correct_phrase": "✅ Ich denke an meinen Freund."
     }
   ],
   "used_phrases": [
@@ -1781,7 +1787,8 @@
     "«Грати» на музичному інструменті: spielen vs. spielen auf",
     "«Сумніватися» у чомусь: zweifeln vs. zweifeln an",
     "«Повернутися» додому: zurückkommen чи zurückkehren?",
-    "«Запобігати» чомусь: verhüten чи vorbeugen?"
+    "«Запобігати» чомусь: verhüten чи vorbeugen?",
+    "«Думати» про когось: anlegen vs. denken an"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

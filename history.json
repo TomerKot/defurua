@@ -39,7 +39,7 @@
     "ді Гегалтсабрехнунґ",
     "ді Шнапсіде"
   ],
-  "last_updated": "2026-12-03T13:11:01.314580",
+  "last_updated": "2026-12-03T16:00:24.946573",
   "history": [
     {
       "date": "2026-10-13",
@@ -1654,6 +1654,12 @@
       "type": "mistake",
       "topic": "«Забувати» чи «здавати» іспит: bestehen чи vergessen?",
       "correct_phrase": "✅ Ich habe meine Prüfung bestanden."
+    },
+    {
+      "date": "2026-12-03 16:00",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

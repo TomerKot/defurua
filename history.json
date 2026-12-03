@@ -39,7 +39,7 @@
     "ді Гегалтсабрехнунґ",
     "ді Шнапсіде"
   ],
-  "last_updated": "2026-12-03T10:37:08.068992",
+  "last_updated": "2026-12-03T13:11:01.314580",
   "history": [
     {
       "date": "2026-10-13",
@@ -1648,6 +1648,12 @@
       "type": "afternoon_phrase",
       "phrase": "Schade um die Zeit!",
       "translation": "Марно згаяний час!"
+    },
+    {
+      "date": "2026-12-03 13:11",
+      "type": "mistake",
+      "topic": "«Забувати» чи «здавати» іспит: bestehen чи vergessen?",
+      "correct_phrase": "✅ Ich habe meine Prüfung bestanden."
     }
   ],
   "used_phrases": [
@@ -1823,7 +1829,8 @@
     "«Сумніватися» у чомусь: zweifeln vs. zweifeln an",
     "«Повернутися» додому: zurückkommen чи zurückkehren?",
     "«Запобігати» чомусь: verhüten чи vorbeugen?",
-    "«Думати» про когось: anlegen vs. denken an"
+    "«Думати» про когось: anlegen vs. denken an",
+    "«Забувати» чи «здавати» іспит: bestehen чи vergessen?"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

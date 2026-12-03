@@ -39,7 +39,7 @@
     "ді Гегалтсабрехнунґ",
     "ді Шнапсіде"
   ],
-  "last_updated": "2026-12-03T06:57:51.699543",
+  "last_updated": "2026-12-03T10:37:08.068992",
   "history": [
     {
       "date": "2026-10-13",
@@ -1642,6 +1642,12 @@
       "word": "die Schnapsidee, -n",
       "translation": "абсурдна ідея, химерна думка, дурниця",
       "rubric": "Розмовна мова та сленг (Umgangssprache)"
+    },
+    {
+      "date": "2026-12-03 10:37",
+      "type": "afternoon_phrase",
+      "phrase": "Schade um die Zeit!",
+      "translation": "Марно згаяний час!"
     }
   ],
   "used_phrases": [
@@ -1679,7 +1685,8 @@
     "Ich bin in Eile.",
     "Keine Ursache!",
     "Keine Ahnung!",
-    "Wie geht es dir?"
+    "Wie geht es dir?",
+    "Schade um die Zeit!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

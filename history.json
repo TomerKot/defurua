@@ -40,7 +40,7 @@
     "ді Шнапсіде",
     "ді Бецалунґ"
   ],
-  "last_updated": "2026-12-04T14:41:12.895038",
+  "last_updated": "2026-12-04T17:23:06.131133",
   "history": [
     {
       "date": "2026-10-13",
@@ -1674,6 +1674,12 @@
       "word": "die Bezahlung, -en",
       "translation": "оплата, розрахунок",
       "rubric": "Типові помилки українців (Typische Fehler)"
+    },
+    {
+      "date": "2026-12-04 17:23",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin oO",
+      "translation": "Я без поняття / Я не орієнтуюся"
     }
   ],
   "used_phrases": [
@@ -1712,7 +1718,8 @@
     "Keine Ursache!",
     "Keine Ahnung!",
     "Wie geht es dir?",
-    "Schade um die Zeit!"
+    "Schade um die Zeit!",
+    "Ich bin oO"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

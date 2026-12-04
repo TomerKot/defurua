@@ -40,7 +40,7 @@
     "ді Шнапсіде",
     "ді Бецалунґ"
   ],
-  "last_updated": "2026-12-04T21:35:04.969019",
+  "last_updated": "2026-12-04T23:06:25.165180",
   "history": [
     {
       "date": "2026-10-13",
@@ -1692,6 +1692,12 @@
       "type": "dialogue",
       "location": "У громадському транспорті / Im Zug / Bus",
       "topic": "Запит про зупинку та перевірку розкладу"
+    },
+    {
+      "date": "2026-12-04 23:06",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про судимість / Antrag auf Erteilung eines Führungszeugnisses",
+      "situation": "Використовується для подачі письмового запиту до місцевого відомства у справах громадян щодо видачі довідки про несудимість для працевлаштування."
     }
   ],
   "used_phrases": [
@@ -1827,7 +1833,8 @@
     "Запит на отримання довідки про професійну кваліфікацію / Anerkennungsbescheinigung anfordern",
     "Запит на отримання довідки про відсутність заборгованості з податків / Unbedenklichkeitsbescheinigung anfordern",
     "Запит на розстрочення боргу за ветеринарні послуги / Ratenzahlungsvereinbarung beim Tierarzt",
-    "Запит на отримання довідки про заробітну плату для надання до відомства / Lohnbescheinigung anfordern"
+    "Запит на отримання довідки про заробітну плату для надання до відомства / Lohnbescheinigung anfordern",
+    "Запит на отримання довідки про судимість / Antrag auf Erteilung eines Führungszeugnisses"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

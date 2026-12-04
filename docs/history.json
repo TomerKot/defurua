@@ -40,7 +40,7 @@
     "ді Шнапсіде",
     "ді Бецалунґ"
   ],
-  "last_updated": "2026-12-04T17:23:06.131133",
+  "last_updated": "2026-12-04T19:39:16.925064",
   "history": [
     {
       "date": "2026-10-13",
@@ -1680,6 +1680,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ich bin oO",
       "translation": "Я без поняття / Я не орієнтуюся"
+    },
+    {
+      "date": "2026-12-04 19:39",
+      "type": "mistake",
+      "topic": "«Починати» чи «починатися»: anfangen/beginnen vs anfangen/beginnen (безособова форма)",
+      "correct_phrase": "✅ Der Film beginnt um 20 Uhr, ich fange es an (або: ich beginne es / ich fange an)."
     }
   ],
   "used_phrases": [
@@ -1858,7 +1864,8 @@
     "«Повернутися» додому: zurückkommen чи zurückkehren?",
     "«Запобігати» чомусь: verhüten чи vorbeugen?",
     "«Думати» про когось: anlegen vs. denken an",
-    "«Забувати» чи «здавати» іспит: bestehen чи vergessen?"
+    "«Забувати» чи «здавати» іспит: bestehen чи vergessen?",
+    "«Починати» чи «починатися»: anfangen/beginnen vs anfangen/beginnen (безособова форма)"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

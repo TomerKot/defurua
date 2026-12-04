@@ -40,7 +40,7 @@
     "ді Шнапсіде",
     "ді Бецалунґ"
   ],
-  "last_updated": "2026-12-04T19:39:16.925064",
+  "last_updated": "2026-12-04T21:35:04.969019",
   "history": [
     {
       "date": "2026-10-13",
@@ -1686,6 +1686,12 @@
       "type": "mistake",
       "topic": "«Починати» чи «починатися»: anfangen/beginnen vs anfangen/beginnen (безособова форма)",
       "correct_phrase": "✅ Der Film beginnt um 20 Uhr, ich fange es an (або: ich beginne es / ich fange an)."
+    },
+    {
+      "date": "2026-12-04 21:35",
+      "type": "dialogue",
+      "location": "У громадському транспорті / Im Zug / Bus",
+      "topic": "Запит про зупинку та перевірку розкладу"
     }
   ],
   "used_phrases": [

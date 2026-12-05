@@ -41,7 +41,7 @@
     "ді Бецалунґ",
     "jemanden auf die Schippe nehmen"
   ],
-  "last_updated": "2026-12-05T19:09:31.710890",
+  "last_updated": "2026-12-05T21:25:38.321229",
   "history": [
     {
       "date": "2026-10-13",
@@ -1724,6 +1724,12 @@
       "type": "mistake",
       "topic": "«Отримувати» чи «ставати»: bekommen vs werden",
       "correct_phrase": "✅ Ich werde müde."
+    },
+    {
+      "date": "2026-12-05 21:25",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

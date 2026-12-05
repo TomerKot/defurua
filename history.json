@@ -38,9 +38,10 @@
     "ді Бєкерай",
     "ді Гегалтсабрехнунґ",
     "ді Шнапсіде",
-    "ді Бецалунґ"
+    "ді Бецалунґ",
+    "jemanden auf die Schippe nehmen"
   ],
-  "last_updated": "2026-12-05T01:19:05.750700",
+  "last_updated": "2026-12-05T15:29:28.804282",
   "history": [
     {
       "date": "2026-10-13",
@@ -1704,6 +1705,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Як правильно сказати: «Я відкриваю вікно»?",
       "topic": "Дієслова з префіксами"
+    },
+    {
+      "date": "2026-12-05 15:29",
+      "type": "morning_word",
+      "word": "jemanden auf die Schippe nehmen",
+      "translation": "брати на кпини, жартувати над кимось, кепкувати",
+      "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
     }
   ],
   "used_phrases": [

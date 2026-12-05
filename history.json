@@ -41,7 +41,7 @@
     "ді Бецалунґ",
     "jemanden auf die Schippe nehmen"
   ],
-  "last_updated": "2026-12-05T15:29:28.804282",
+  "last_updated": "2026-12-05T17:28:36.576657",
   "history": [
     {
       "date": "2026-10-13",
@@ -1712,6 +1712,12 @@
       "word": "jemanden auf die Schippe nehmen",
       "translation": "брати на кпини, жартувати над кимось, кепкувати",
       "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
+    },
+    {
+      "date": "2026-12-05 17:28",
+      "type": "afternoon_phrase",
+      "phrase": "Schöne Grüße!",
+      "translation": "Найкращі вітання! / Вітаю!"
     }
   ],
   "used_phrases": [
@@ -1751,7 +1757,8 @@
     "Keine Ahnung!",
     "Wie geht es dir?",
     "Schade um die Zeit!",
-    "Ich bin oO"
+    "Ich bin oO",
+    "Schöne Grüße!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

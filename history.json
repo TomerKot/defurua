@@ -41,7 +41,7 @@
     "ді Бецалунґ",
     "jemanden auf die Schippe nehmen"
   ],
-  "last_updated": "2026-12-05T21:25:38.321229",
+  "last_updated": "2026-12-05T22:40:03.448009",
   "history": [
     {
       "date": "2026-10-13",
@@ -1730,6 +1730,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-12-05 22:40",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses",
+      "situation": "Використовується для подання заявки до місцевого відомства у справах мешканців (Bürgeramt) на отримання довідки про відсутність судимості, яка необхідна для працевлаштування."
     }
   ],
   "used_phrases": [
@@ -1868,7 +1874,8 @@
     "Запит на отримання довідки про відсутність заборгованості з податків / Unbedenklichkeitsbescheinigung anfordern",
     "Запит на розстрочення боргу за ветеринарні послуги / Ratenzahlungsvereinbarung beim Tierarzt",
     "Запит на отримання довідки про заробітну плату для надання до відомства / Lohnbescheinigung anfordern",
-    "Запит на отримання довідки про судимість / Antrag auf Erteilung eines Führungszeugnisses"
+    "Запит на отримання довідки про судимість / Antrag auf Erteilung eines Führungszeugnisses",
+    "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

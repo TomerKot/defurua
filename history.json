@@ -41,7 +41,7 @@
     "ді Бецалунґ",
     "jemanden auf die Schippe nehmen"
   ],
-  "last_updated": "2026-12-05T17:28:36.576657",
+  "last_updated": "2026-12-05T19:09:31.710890",
   "history": [
     {
       "date": "2026-10-13",
@@ -1718,6 +1718,12 @@
       "type": "afternoon_phrase",
       "phrase": "Schöne Grüße!",
       "translation": "Найкращі вітання! / Вітаю!"
+    },
+    {
+      "date": "2026-12-05 19:09",
+      "type": "mistake",
+      "topic": "«Отримувати» чи «ставати»: bekommen vs werden",
+      "correct_phrase": "✅ Ich werde müde."
     }
   ],
   "used_phrases": [
@@ -1900,7 +1906,8 @@
     "«Запобігати» чомусь: verhüten чи vorbeugen?",
     "«Думати» про когось: anlegen vs. denken an",
     "«Забувати» чи «здавати» іспит: bestehen чи vergessen?",
-    "«Починати» чи «починатися»: anfangen/beginnen vs anfangen/beginnen (безособова форма)"
+    "«Починати» чи «починатися»: anfangen/beginnen vs anfangen/beginnen (безособова форма)",
+    "«Отримувати» чи «ставати»: bekommen vs werden"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

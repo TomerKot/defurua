@@ -42,7 +42,7 @@
     "jemanden auf die Schippe nehmen",
     "ді үберарбайтунг"
   ],
-  "last_updated": "2026-12-06T19:06:32.407123",
+  "last_updated": "2026-12-06T21:26:21.060132",
   "history": [
     {
       "date": "2026-10-13",
@@ -1762,6 +1762,12 @@
       "type": "mistake",
       "topic": "«Задавати» питання: stellen чи fragen?",
       "correct_phrase": "✅ Ich stelle dir eine Frage. (або: Ich frage dich.)"
+    },
+    {
+      "date": "2026-12-06 21:26",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

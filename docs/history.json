@@ -39,9 +39,10 @@
     "ді Гегалтсабрехнунґ",
     "ді Шнапсіде",
     "ді Бецалунґ",
-    "jemanden auf die Schippe nehmen"
+    "jemanden auf die Schippe nehmen",
+    "ді үберарбайтунг"
   ],
-  "last_updated": "2026-12-06T00:31:03.924565",
+  "last_updated": "2026-12-06T15:32:14.904531",
   "history": [
     {
       "date": "2026-10-13",
@@ -1742,6 +1743,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Як утворити множину від слова «das Kind» (дитина)?",
       "topic": "Утворення множини на -er"
+    },
+    {
+      "date": "2026-12-06 15:32",
+      "type": "morning_word",
+      "word": "die Überarbeitung, -en",
+      "translation": "перевтома, перепрацювання",
+      "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
     }
   ],
   "used_phrases": [

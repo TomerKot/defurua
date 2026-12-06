@@ -42,7 +42,7 @@
     "jemanden auf die Schippe nehmen",
     "ді үберарбайтунг"
   ],
-  "last_updated": "2026-12-06T17:26:43.375560",
+  "last_updated": "2026-12-06T19:06:32.407123",
   "history": [
     {
       "date": "2026-10-13",
@@ -1756,6 +1756,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ich bin im Bilde",
       "translation": "Я в курсі справ"
+    },
+    {
+      "date": "2026-12-06 19:06",
+      "type": "mistake",
+      "topic": "«Задавати» питання: stellen чи fragen?",
+      "correct_phrase": "✅ Ich stelle dir eine Frage. (або: Ich frage dich.)"
     }
   ],
   "used_phrases": [
@@ -1942,7 +1948,8 @@
     "«Думати» про когось: anlegen vs. denken an",
     "«Забувати» чи «здавати» іспит: bestehen чи vergessen?",
     "«Починати» чи «починатися»: anfangen/beginnen vs anfangen/beginnen (безособова форма)",
-    "«Отримувати» чи «ставати»: bekommen vs werden"
+    "«Отримувати» чи «ставати»: bekommen vs werden",
+    "«Задавати» питання: stellen чи fragen?"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

@@ -42,7 +42,7 @@
     "jemanden auf die Schippe nehmen",
     "ді үберарбайтунг"
   ],
-  "last_updated": "2026-12-06T15:32:14.904531",
+  "last_updated": "2026-12-06T17:26:43.375560",
   "history": [
     {
       "date": "2026-10-13",
@@ -1750,6 +1750,12 @@
       "word": "die Überarbeitung, -en",
       "translation": "перевтома, перепрацювання",
       "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
+    },
+    {
+      "date": "2026-12-06 17:26",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin im Bilde",
+      "translation": "Я в курсі справ"
     }
   ],
   "used_phrases": [
@@ -1790,7 +1796,8 @@
     "Wie geht es dir?",
     "Schade um die Zeit!",
     "Ich bin oO",
-    "Schöne Grüße!"
+    "Schöne Grüße!",
+    "Ich bin im Bilde"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

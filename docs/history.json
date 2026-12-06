@@ -42,7 +42,7 @@
     "jemanden auf die Schippe nehmen",
     "ді үберарбайтунг"
   ],
-  "last_updated": "2026-12-06T21:26:21.060132",
+  "last_updated": "2026-12-06T22:43:52.138486",
   "history": [
     {
       "date": "2026-10-13",
@@ -1768,6 +1768,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-12-06 22:43",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про заробітну плату (Entgeltbescheinigung anfordern)",
+      "situation": "Використовується для звернення до роботодавця з вимогою надати довідку про заробітну плату, необхідну для пред'явлення до державних установ чи відомств."
     }
   ],
   "used_phrases": [
@@ -1909,7 +1915,8 @@
     "Запит на розстрочення боргу за ветеринарні послуги / Ratenzahlungsvereinbarung beim Tierarzt",
     "Запит на отримання довідки про заробітну плату для надання до відомства / Lohnbescheinigung anfordern",
     "Запит на отримання довідки про судимість / Antrag auf Erteilung eines Führungszeugnisses",
-    "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses"
+    "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses",
+    "Запит на отримання довідки про заробітну плату (Entgeltbescheinigung anfordern)"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

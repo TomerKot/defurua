@@ -43,7 +43,7 @@
     "ді үберарбайтунг",
     "ді апотеке"
   ],
-  "last_updated": "2026-12-07T19:02:10.416313",
+  "last_updated": "2026-12-07T22:06:21.749178",
   "history": [
     {
       "date": "2026-10-13",
@@ -1788,6 +1788,12 @@
       "word": "die Apotheke, -n",
       "translation": "аптека",
       "rubric": "Побут та щоденне життя (Alltag)"
+    },
+    {
+      "date": "2026-12-07 22:06",
+      "type": "afternoon_phrase",
+      "phrase": "Macht so weiter!",
+      "translation": "Так тримати!"
     }
   ],
   "used_phrases": [
@@ -1829,7 +1835,8 @@
     "Schade um die Zeit!",
     "Ich bin oO",
     "Schöne Grüße!",
-    "Ich bin im Bilde"
+    "Ich bin im Bilde",
+    "Macht so weiter!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

@@ -40,9 +40,10 @@
     "ді Шнапсіде",
     "ді Бецалунґ",
     "jemanden auf die Schippe nehmen",
-    "ді үберарбайтунг"
+    "ді үберарбайтунг",
+    "ді апотеке"
   ],
-  "last_updated": "2026-12-07T00:36:06.592230",
+  "last_updated": "2026-12-07T19:02:10.416313",
   "history": [
     {
       "date": "2026-10-13",
@@ -1780,6 +1781,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Як правильно утворити множину від слова die Frau (жінка)?",
       "topic": "Утворення множини іменників на -en"
+    },
+    {
+      "date": "2026-12-07 19:02",
+      "type": "morning_word",
+      "word": "die Apotheke, -n",
+      "translation": "аптека",
+      "rubric": "Побут та щоденне життя (Alltag)"
     }
   ],
   "used_phrases": [

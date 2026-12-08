@@ -44,7 +44,7 @@
     "ді апотеке",
     "ді үбервайзунґ"
   ],
-  "last_updated": "2026-12-08T18:05:49.977628",
+  "last_updated": "2026-12-08T20:48:59.940404",
   "history": [
     {
       "date": "2026-10-13",
@@ -1826,6 +1826,12 @@
       "word": "die Überweisung, -en",
       "translation": "банківський переказ",
       "rubric": "Граматика без нудоти (Grammatik)"
+    },
+    {
+      "date": "2026-12-08 20:48",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin gleich so weit!",
+      "translation": "Я зараз буду готовий! / Я майже закінчив!"
     }
   ],
   "used_phrases": [
@@ -1868,7 +1874,8 @@
     "Ich bin oO",
     "Schöne Grüße!",
     "Ich bin im Bilde",
-    "Macht so weiter!"
+    "Macht so weiter!",
+    "Ich bin gleich so weit!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

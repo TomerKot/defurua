@@ -43,7 +43,7 @@
     "ді үберарбайтунг",
     "ді апотеке"
   ],
-  "last_updated": "2026-12-07T22:06:21.749178",
+  "last_updated": "2026-12-08T00:23:18.833679",
   "history": [
     {
       "date": "2026-10-13",
@@ -1794,6 +1794,12 @@
       "type": "afternoon_phrase",
       "phrase": "Macht so weiter!",
       "translation": "Так тримати!"
+    },
+    {
+      "date": "2026-12-08 00:23",
+      "type": "mistake",
+      "topic": "«Виправдовуватися» чи «вибачатися»: rechtfertigen vs. sich entschuldigen",
+      "correct_phrase": "✅ Ich muss mich entschuldigen, dass ich zu spät komme."
     }
   ],
   "used_phrases": [
@@ -1984,7 +1990,8 @@
     "«Забувати» чи «здавати» іспит: bestehen чи vergessen?",
     "«Починати» чи «починатися»: anfangen/beginnen vs anfangen/beginnen (безособова форма)",
     "«Отримувати» чи «ставати»: bekommen vs werden",
-    "«Задавати» питання: stellen чи fragen?"
+    "«Задавати» питання: stellen чи fragen?",
+    "«Виправдовуватися» чи «вибачатися»: rechtfertigen vs. sich entschuldigen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

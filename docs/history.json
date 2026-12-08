@@ -43,7 +43,7 @@
     "ді үберарбайтунг",
     "ді апотеке"
   ],
-  "last_updated": "2026-12-08T00:23:18.833679",
+  "last_updated": "2026-12-08T03:07:38.387039",
   "history": [
     {
       "date": "2026-10-13",
@@ -1800,6 +1800,12 @@
       "type": "mistake",
       "topic": "«Виправдовуватися» чи «вибачатися»: rechtfertigen vs. sich entschuldigen",
       "correct_phrase": "✅ Ich muss mich entschuldigen, dass ich zu spät komme."
+    },
+    {
+      "date": "2026-12-08 03:07",
+      "type": "dialogue",
+      "location": "У приймальної комісії спортклубу / Im Sportverein",
+      "topic": "Запис на секцію або тренування"
     }
   ],
   "used_phrases": [

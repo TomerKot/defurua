@@ -43,7 +43,7 @@
     "ді үберарбайтунг",
     "ді апотеке"
   ],
-  "last_updated": "2026-12-08T03:07:38.387039",
+  "last_updated": "2026-12-08T04:55:22.868689",
   "history": [
     {
       "date": "2026-10-13",
@@ -1806,6 +1806,12 @@
       "type": "dialogue",
       "location": "У приймальної комісії спортклубу / Im Sportverein",
       "topic": "Запис на секцію або тренування"
+    },
+    {
+      "date": "2026-12-08 04:55",
+      "type": "musterbrief",
+      "topic": "Запит на розстрочення боргу за рахунок від автосервісу / Ratenzahlungsvereinbarung für Werkstattrechnung",
+      "situation": "Використовується для звернення до автомайстерні з проханням надати можливість сплатити великий рахунок за ремонт автомобіля частинами."
     }
   ],
   "used_phrases": [
@@ -1950,7 +1956,8 @@
     "Запит на отримання довідки про заробітну плату для надання до відомства / Lohnbescheinigung anfordern",
     "Запит на отримання довідки про судимість / Antrag auf Erteilung eines Führungszeugnisses",
     "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses",
-    "Запит на отримання довідки про заробітну плату (Entgeltbescheinigung anfordern)"
+    "Запит на отримання довідки про заробітну плату (Entgeltbescheinigung anfordern)",
+    "Запит на розстрочення боргу за рахунок від автосервісу / Ratenzahlungsvereinbarung für Werkstattrechnung"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

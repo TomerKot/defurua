@@ -45,7 +45,7 @@
     "ді үбервайзунґ",
     "ді Арбайтсерлаубніс"
   ],
-  "last_updated": "2026-12-09T20:36:18.385585",
+  "last_updated": "2026-12-09T23:41:09.870428",
   "history": [
     {
       "date": "2026-10-13",
@@ -1858,6 +1858,12 @@
       "word": "die Arbeitserlaubnis (die Arbeitserlaubnisse)",
       "translation": "дозвіл на роботу",
       "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
+    },
+    {
+      "date": "2026-12-09 23:41",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin knapp bei Kasse",
+      "translation": "У мене зараз скрутно з грошима / я без грошей"
     }
   ],
   "used_phrases": [
@@ -1901,7 +1907,8 @@
     "Schöne Grüße!",
     "Ich bin im Bilde",
     "Macht so weiter!",
-    "Ich bin gleich so weit!"
+    "Ich bin gleich so weit!",
+    "Ich bin knapp bei Kasse"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

@@ -42,9 +42,10 @@
     "jemanden auf die Schippe nehmen",
     "ді үберарбайтунг",
     "ді апотеке",
-    "ді үбервайзунґ"
+    "ді үбервайзунґ",
+    "ді Арбайтсерлаубніс"
   ],
-  "last_updated": "2026-12-09T03:54:25.460034",
+  "last_updated": "2026-12-09T20:36:18.385585",
   "history": [
     {
       "date": "2026-10-13",
@@ -1850,6 +1851,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Обежіть правильний варіант: \"Ich trage ein ... Hemd.\"",
       "topic": "Прикметникові закінчення після ein"
+    },
+    {
+      "date": "2026-12-09 20:36",
+      "type": "morning_word",
+      "word": "die Arbeitserlaubnis (die Arbeitserlaubnisse)",
+      "translation": "дозвіл на роботу",
+      "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
     }
   ],
   "used_phrases": [

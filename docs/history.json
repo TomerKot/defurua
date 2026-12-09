@@ -44,7 +44,7 @@
     "ді апотеке",
     "ді үбервайзунґ"
   ],
-  "last_updated": "2026-12-09T00:15:21.173320",
+  "last_updated": "2026-12-09T01:46:22.817668",
   "history": [
     {
       "date": "2026-10-13",
@@ -1838,6 +1838,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-12-09 01:46",
+      "type": "musterbrief",
+      "topic": "Запит на розірвання договору добровільного страхування життя / Vorzeitige Kündigung der Lebensversicherung",
+      "situation": "Використовується для дострокового припинення договору страхування життя та повернення викупної суми."
     }
   ],
   "used_phrases": [
@@ -1985,7 +1991,8 @@
     "Запит на отримання довідки про судимість / Antrag auf Erteilung eines Führungszeugnisses",
     "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses",
     "Запит на отримання довідки про заробітну плату (Entgeltbescheinigung anfordern)",
-    "Запит на розстрочення боргу за рахунок від автосервісу / Ratenzahlungsvereinbarung für Werkstattrechnung"
+    "Запит на розстрочення боргу за рахунок від автосервісу / Ratenzahlungsvereinbarung für Werkstattrechnung",
+    "Запит на розірвання договору добровільного страхування життя / Vorzeitige Kündigung der Lebensversicherung"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

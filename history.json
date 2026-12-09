@@ -44,7 +44,7 @@
     "ді апотеке",
     "ді үбервайзунґ"
   ],
-  "last_updated": "2026-12-08T20:48:59.940404",
+  "last_updated": "2026-12-09T00:15:21.173320",
   "history": [
     {
       "date": "2026-10-13",
@@ -1832,6 +1832,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ich bin gleich so weit!",
       "translation": "Я зараз буду готовий! / Я майже закінчив!"
+    },
+    {
+      "date": "2026-12-09 00:15",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

@@ -45,7 +45,7 @@
     "ді үбервайзунґ",
     "ді Арбайтсерлаубніс"
   ],
-  "last_updated": "2026-12-10T04:27:41.374443",
+  "last_updated": "2026-12-10T06:12:03.966413",
   "history": [
     {
       "date": "2026-10-13",
@@ -1876,6 +1876,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-12-10 06:12",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde",
+      "situation": "Використовується для звернення до місцевого відомства у справах громадян (Bürgeramt) з метою замовлення спеціальної довідки про відсутність судимості для роботодавця."
     }
   ],
   "used_phrases": [
@@ -2026,7 +2032,8 @@
     "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses",
     "Запит на отримання довідки про заробітну плату (Entgeltbescheinigung anfordern)",
     "Запит на розстрочення боргу за рахунок від автосервісу / Ratenzahlungsvereinbarung für Werkstattrechnung",
-    "Запит на розірвання договору добровільного страхування життя / Vorzeitige Kündigung der Lebensversicherung"
+    "Запит на розірвання договору добровільного страхування життя / Vorzeitige Kündigung der Lebensversicherung",
+    "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

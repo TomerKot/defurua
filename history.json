@@ -45,7 +45,7 @@
     "ді үбервайзунґ",
     "ді Арбайтсерлаубніс"
   ],
-  "last_updated": "2026-12-09T23:41:09.870428",
+  "last_updated": "2026-12-10T01:21:37.644131",
   "history": [
     {
       "date": "2026-10-13",
@@ -1864,6 +1864,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ich bin knapp bei Kasse",
       "translation": "У мене зараз скрутно з грошима / я без грошей"
+    },
+    {
+      "date": "2026-12-10 01:21",
+      "type": "mistake",
+      "topic": "«Порадити» чи «радити»: raten vs. empfehlen",
+      "correct_phrase": "✅ Ich empfehle dir dieses Buch."
     }
   ],
   "used_phrases": [
@@ -2061,7 +2067,8 @@
     "«Починати» чи «починатися»: anfangen/beginnen vs anfangen/beginnen (безособова форма)",
     "«Отримувати» чи «ставати»: bekommen vs werden",
     "«Задавати» питання: stellen чи fragen?",
-    "«Виправдовуватися» чи «вибачатися»: rechtfertigen vs. sich entschuldigen"
+    "«Виправдовуватися» чи «вибачатися»: rechtfertigen vs. sich entschuldigen",
+    "«Порадити» чи «радити»: raten vs. empfehlen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

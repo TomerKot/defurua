@@ -45,7 +45,7 @@
     "ді үбервайзунґ",
     "ді Арбайтсерлаубніс"
   ],
-  "last_updated": "2026-12-10T01:21:37.644131",
+  "last_updated": "2026-12-10T04:27:41.374443",
   "history": [
     {
       "date": "2026-10-13",
@@ -1870,6 +1870,12 @@
       "type": "mistake",
       "topic": "«Порадити» чи «радити»: raten vs. empfehlen",
       "correct_phrase": "✅ Ich empfehle dir dieses Buch."
+    },
+    {
+      "date": "2026-12-10 04:27",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

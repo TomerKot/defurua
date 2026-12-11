@@ -46,7 +46,7 @@
     "ді Арбайтсерлаубніс",
     "der Kater"
   ],
-  "last_updated": "2026-12-11T06:44:50.558915",
+  "last_updated": "2026-12-11T07:59:42.402832",
   "history": [
     {
       "date": "2026-10-13",
@@ -1914,6 +1914,12 @@
       "type": "dialogue",
       "location": "У громадському транспорті / Im Zug / Bus",
       "topic": "Запитати про зупинку та пересадку"
+    },
+    {
+      "date": "2026-12-11 07:59",
+      "type": "musterbrief",
+      "topic": "Запит на розстрочення боргу за рахунок від стоматолога / Antrag auf Ratenzahlung beim Zahnarzt",
+      "situation": "Використовується для подання офіційного прохання до стоматологічної клініки про сплату рахунку за приватні послуги частинами."
     }
   ],
   "used_phrases": [
@@ -2067,7 +2073,8 @@
     "Запит на отримання довідки про заробітну плату (Entgeltbescheinigung anfordern)",
     "Запит на розстрочення боргу за рахунок від автосервісу / Ratenzahlungsvereinbarung für Werkstattrechnung",
     "Запит на розірвання договору добровільного страхування життя / Vorzeitige Kündigung der Lebensversicherung",
-    "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde"
+    "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde",
+    "Запит на розстрочення боргу за рахунок від стоматолога / Antrag auf Ratenzahlung beim Zahnarzt"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

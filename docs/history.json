@@ -46,7 +46,7 @@
     "ді Арбайтсерлаубніс",
     "der Kater"
   ],
-  "last_updated": "2026-12-11T04:14:51.519416",
+  "last_updated": "2026-12-11T06:44:50.558915",
   "history": [
     {
       "date": "2026-10-13",
@@ -1908,6 +1908,12 @@
       "type": "mistake",
       "topic": "«Користуватися» чи «бути» телефоном: benützen vs. sein",
       "correct_phrase": "✅ Ich benutze das Handy."
+    },
+    {
+      "date": "2026-12-11 06:44",
+      "type": "dialogue",
+      "location": "У громадському транспорті / Im Zug / Bus",
+      "topic": "Запитати про зупинку та пересадку"
     }
   ],
   "used_phrases": [

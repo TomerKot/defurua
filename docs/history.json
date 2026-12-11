@@ -46,7 +46,7 @@
     "ді Арбайтсерлаубніс",
     "der Kater"
   ],
-  "last_updated": "2026-12-10T22:24:21.014821",
+  "last_updated": "2026-12-11T01:57:56.441142",
   "history": [
     {
       "date": "2026-10-13",
@@ -1896,6 +1896,12 @@
       "word": "der Kater (-)",
       "translation": "похмілля (а також кіт)",
       "rubric": "Розмовна мова та сленг (Umgangssprache)"
+    },
+    {
+      "date": "2026-12-11 01:57",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin gespannt!",
+      "translation": "Мені дуже цікаво! / Кортить дізнатися!"
     }
   ],
   "used_phrases": [
@@ -1940,7 +1946,8 @@
     "Ich bin im Bilde",
     "Macht so weiter!",
     "Ich bin gleich so weit!",
-    "Ich bin knapp bei Kasse"
+    "Ich bin knapp bei Kasse",
+    "Ich bin gespannt!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

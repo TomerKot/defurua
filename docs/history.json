@@ -46,7 +46,7 @@
     "ді Арбайтсерлаубніс",
     "der Kater"
   ],
-  "last_updated": "2026-12-11T01:57:56.441142",
+  "last_updated": "2026-12-11T04:14:51.519416",
   "history": [
     {
       "date": "2026-10-13",
@@ -1902,6 +1902,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ich bin gespannt!",
       "translation": "Мені дуже цікаво! / Кортить дізнатися!"
+    },
+    {
+      "date": "2026-12-11 04:14",
+      "type": "mistake",
+      "topic": "«Користуватися» чи «бути» телефоном: benützen vs. sein",
+      "correct_phrase": "✅ Ich benutze das Handy."
     }
   ],
   "used_phrases": [
@@ -2103,7 +2109,8 @@
     "«Отримувати» чи «ставати»: bekommen vs werden",
     "«Задавати» питання: stellen чи fragen?",
     "«Виправдовуватися» чи «вибачатися»: rechtfertigen vs. sich entschuldigen",
-    "«Порадити» чи «радити»: raten vs. empfehlen"
+    "«Порадити» чи «радити»: raten vs. empfehlen",
+    "«Користуватися» чи «бути» телефоном: benützen vs. sein"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

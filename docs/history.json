@@ -47,7 +47,7 @@
     "der Kater",
     "ді Ґіфт"
   ],
-  "last_updated": "2026-12-12T03:59:50.515097",
+  "last_updated": "2026-12-12T06:42:05.317730",
   "history": [
     {
       "date": "2026-10-13",
@@ -1946,6 +1946,12 @@
       "type": "mistake",
       "topic": "«Сміятися з когось/чогось»: lachen über vs. lachen von",
       "correct_phrase": "✅ Ich lache über meinen Freund."
+    },
+    {
+      "date": "2026-12-12 06:42",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

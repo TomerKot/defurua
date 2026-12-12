@@ -47,7 +47,7 @@
     "der Kater",
     "ді Ґіфт"
   ],
-  "last_updated": "2026-12-11T23:15:21.969342",
+  "last_updated": "2026-12-12T01:52:09.158459",
   "history": [
     {
       "date": "2026-10-13",
@@ -1934,6 +1934,12 @@
       "word": "die Gift",
       "translation": "отрута",
       "rubric": "Типові помилки українців (Typische Fehler)"
+    },
+    {
+      "date": "2026-12-12 01:52",
+      "type": "afternoon_phrase",
+      "phrase": "Ach, mach dir keinen Kopf!",
+      "translation": "Ет, не переймайся!"
     }
   ],
   "used_phrases": [
@@ -1979,7 +1985,8 @@
     "Macht so weiter!",
     "Ich bin gleich so weit!",
     "Ich bin knapp bei Kasse",
-    "Ich bin gespannt!"
+    "Ich bin gespannt!",
+    "Ach, mach dir keinen Kopf!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

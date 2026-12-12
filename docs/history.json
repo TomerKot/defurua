@@ -47,7 +47,7 @@
     "der Kater",
     "ді Ґіфт"
   ],
-  "last_updated": "2026-12-12T06:42:05.317730",
+  "last_updated": "2026-12-12T08:08:31.956074",
   "history": [
     {
       "date": "2026-10-13",
@@ -1952,6 +1952,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-12-12 08:08",
+      "type": "musterbrief",
+      "topic": "Запит на зустріч із соціальним працівником у центрі зайнятості / Terminanfrage im Jobcenter",
+      "situation": "Використовується для узгодження індивідуальної консультації чи вирішення поточних питань щодо інтеграції та допомоги у Jobcenter."
     }
   ],
   "used_phrases": [
@@ -2108,7 +2114,8 @@
     "Запит на розстрочення боргу за рахунок від автосервісу / Ratenzahlungsvereinbarung für Werkstattrechnung",
     "Запит на розірвання договору добровільного страхування життя / Vorzeitige Kündigung der Lebensversicherung",
     "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde",
-    "Запит на розстрочення боргу за рахунок від стоматолога / Antrag auf Ratenzahlung beim Zahnarzt"
+    "Запит на розстрочення боргу за рахунок від стоматолога / Antrag auf Ratenzahlung beim Zahnarzt",
+    "Запит на зустріч із соціальним працівником у центрі зайнятості / Terminanfrage im Jobcenter"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

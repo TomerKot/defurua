@@ -45,9 +45,10 @@
     "ді үбервайзунґ",
     "ді Арбайтсерлаубніс",
     "der Kater",
-    "ді Ґіфт"
+    "ді Ґіфт",
+    "ді Трепенгаусвохе"
   ],
-  "last_updated": "2026-12-12T09:53:50.213816",
+  "last_updated": "2026-12-12T21:57:46.673949",
   "history": [
     {
       "date": "2026-10-13",
@@ -1964,6 +1965,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Обежіть правильний варіант перекладу фрази: «Я купую свіже молоко».",
       "topic": "Прикметники без артикля в Akkusativ"
+    },
+    {
+      "date": "2026-12-12 21:57",
+      "type": "morning_word",
+      "word": "die Treppenhauswoche (die Treppenhauswochen)",
+      "translation": "тиждень прибирання під'їзду",
+      "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
     }
   ],
   "used_phrases": [

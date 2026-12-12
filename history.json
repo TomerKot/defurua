@@ -47,7 +47,7 @@
     "der Kater",
     "ді Ґіфт"
   ],
-  "last_updated": "2026-12-12T01:52:09.158459",
+  "last_updated": "2026-12-12T03:59:50.515097",
   "history": [
     {
       "date": "2026-10-13",
@@ -1940,6 +1940,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ach, mach dir keinen Kopf!",
       "translation": "Ет, не переймайся!"
+    },
+    {
+      "date": "2026-12-12 03:59",
+      "type": "mistake",
+      "topic": "«Сміятися з когось/чогось»: lachen über vs. lachen von",
+      "correct_phrase": "✅ Ich lache über meinen Freund."
     }
   ],
   "used_phrases": [
@@ -2145,7 +2151,8 @@
     "«Задавати» питання: stellen чи fragen?",
     "«Виправдовуватися» чи «вибачатися»: rechtfertigen vs. sich entschuldigen",
     "«Порадити» чи «радити»: raten vs. empfehlen",
-    "«Користуватися» чи «бути» телефоном: benützen vs. sein"
+    "«Користуватися» чи «бути» телефоном: benützen vs. sein",
+    "«Сміятися з когось/чогось»: lachen über vs. lachen von"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

@@ -48,7 +48,7 @@
     "ді Ґіфт",
     "ді Трепенгаусвохе"
   ],
-  "last_updated": "2026-12-12T21:57:46.673949",
+  "last_updated": "2026-12-13T00:30:10.918384",
   "history": [
     {
       "date": "2026-10-13",
@@ -1972,6 +1972,12 @@
       "word": "die Treppenhauswoche (die Treppenhauswochen)",
       "translation": "тиждень прибирання під'їзду",
       "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
+    },
+    {
+      "date": "2026-12-13 00:30",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin dran.",
+      "translation": "Зараз моя черга."
     }
   ],
   "used_phrases": [
@@ -2018,7 +2024,8 @@
     "Ich bin gleich so weit!",
     "Ich bin knapp bei Kasse",
     "Ich bin gespannt!",
-    "Ach, mach dir keinen Kopf!"
+    "Ach, mach dir keinen Kopf!",
+    "Ich bin dran."
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

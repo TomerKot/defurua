@@ -48,7 +48,7 @@
     "ді Ґіфт",
     "ді Трепенгаусвохе"
   ],
-  "last_updated": "2026-12-13T02:37:57.744812",
+  "last_updated": "2026-12-13T05:20:40.236446",
   "history": [
     {
       "date": "2026-10-13",
@@ -1984,6 +1984,12 @@
       "type": "mistake",
       "topic": "«Пообідати» чи «з'їсти обід»: zu Mittag essen vs. ein Mittagessen machen",
       "correct_phrase": "✅ Ich esse um 14 Uhr zu Mittag."
+    },
+    {
+      "date": "2026-12-13 05:20",
+      "type": "dialogue",
+      "location": "У громадському транспорті (Im Zug / Bus)",
+      "topic": "Запит про зупинку та вихід"
     }
   ],
   "used_phrases": [

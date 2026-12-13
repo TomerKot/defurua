@@ -48,7 +48,7 @@
     "ді Ґіфт",
     "ді Трепенгаусвохе"
   ],
-  "last_updated": "2026-12-13T00:30:10.918384",
+  "last_updated": "2026-12-13T02:37:57.744812",
   "history": [
     {
       "date": "2026-10-13",
@@ -1978,6 +1978,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ich bin dran.",
       "translation": "Зараз моя черга."
+    },
+    {
+      "date": "2026-12-13 02:37",
+      "type": "mistake",
+      "topic": "«Пообідати» чи «з'їсти обід»: zu Mittag essen vs. ein Mittagessen machen",
+      "correct_phrase": "✅ Ich esse um 14 Uhr zu Mittag."
     }
   ],
   "used_phrases": [
@@ -2187,7 +2193,8 @@
     "«Виправдовуватися» чи «вибачатися»: rechtfertigen vs. sich entschuldigen",
     "«Порадити» чи «радити»: raten vs. empfehlen",
     "«Користуватися» чи «бути» телефоном: benützen vs. sein",
-    "«Сміятися з когось/чогось»: lachen über vs. lachen von"
+    "«Сміятися з когось/чогось»: lachen über vs. lachen von",
+    "«Пообідати» чи «з'їсти обід»: zu Mittag essen vs. ein Mittagessen machen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

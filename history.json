@@ -48,7 +48,7 @@
     "ді Ґіфт",
     "ді Трепенгаусвохе"
   ],
-  "last_updated": "2026-12-13T05:20:40.236446",
+  "last_updated": "2026-12-13T06:20:35.782976",
   "history": [
     {
       "date": "2026-10-13",
@@ -1990,6 +1990,12 @@
       "type": "dialogue",
       "location": "У громадському транспорті (Im Zug / Bus)",
       "topic": "Запит про зупинку та вихід"
+    },
+    {
+      "date": "2026-12-13 06:20",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про відсутність заборгованості з комунальних послуг / Antrag auf Unbedenklichkeitsbescheinigung (Nebenkosten)",
+      "situation": "Використовується для звернення до житлово-експлуатаційної компанії або орендодавця з метою отримання довідки про відсутність боргів за комунальні послуги перед укладанням нового договору чи виїздом."
     }
   ],
   "used_phrases": [
@@ -2149,7 +2155,8 @@
     "Запит на розірвання договору добровільного страхування життя / Vorzeitige Kündigung der Lebensversicherung",
     "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde",
     "Запит на розстрочення боргу за рахунок від стоматолога / Antrag auf Ratenzahlung beim Zahnarzt",
-    "Запит на зустріч із соціальним працівником у центрі зайнятості / Terminanfrage im Jobcenter"
+    "Запит на зустріч із соціальним працівником у центрі зайнятості / Terminanfrage im Jobcenter",
+    "Запит на отримання довідки про відсутність заборгованості з комунальних послуг / Antrag auf Unbedenklichkeitsbescheinigung (Nebenkosten)"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

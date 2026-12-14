@@ -49,7 +49,7 @@
     "ді Трепенгаусвохе",
     "ді Умляйтунг"
   ],
-  "last_updated": "2026-12-13T21:19:17.957132",
+  "last_updated": "2026-12-14T00:06:30.933697",
   "history": [
     {
       "date": "2026-10-13",
@@ -2010,6 +2010,12 @@
       "word": "die Umleitung (-en)",
       "translation": "об'їзд",
       "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
+    },
+    {
+      "date": "2026-12-14 00:06",
+      "type": "afternoon_phrase",
+      "phrase": "Macht macht erfinderisch",
+      "translation": "Кмітливість народжується у скруті (дослівно: нужда робить винахідливим)"
     }
   ],
   "used_phrases": [
@@ -2057,7 +2063,8 @@
     "Ich bin knapp bei Kasse",
     "Ich bin gespannt!",
     "Ach, mach dir keinen Kopf!",
-    "Ich bin dran."
+    "Ich bin dran.",
+    "Macht macht erfinderisch"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

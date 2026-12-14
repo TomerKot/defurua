@@ -49,7 +49,7 @@
     "ді Трепенгаусвохе",
     "ді Умляйтунг"
   ],
-  "last_updated": "2026-12-14T00:06:30.933697",
+  "last_updated": "2026-12-14T02:22:55.907415",
   "history": [
     {
       "date": "2026-10-13",
@@ -2016,6 +2016,12 @@
       "type": "afternoon_phrase",
       "phrase": "Macht macht erfinderisch",
       "translation": "Кмітливість народжується у скруті (дослівно: нужда робить винахідливим)"
+    },
+    {
+      "date": "2026-12-14 02:22",
+      "type": "mistake",
+      "topic": "«Грати в» гру чи вид спорту: spielen vs. machen",
+      "correct_phrase": "✅ Ich spiele Fußball."
     }
   ],
   "used_phrases": [
@@ -2229,7 +2235,8 @@
     "«Порадити» чи «радити»: raten vs. empfehlen",
     "«Користуватися» чи «бути» телефоном: benützen vs. sein",
     "«Сміятися з когось/чогось»: lachen über vs. lachen von",
-    "«Пообідати» чи «з'їсти обід»: zu Mittag essen vs. ein Mittagessen machen"
+    "«Пообідати» чи «з'їсти обід»: zu Mittag essen vs. ein Mittagessen machen",
+    "«Грати в» гру чи вид спорту: spielen vs. machen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

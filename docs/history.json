@@ -49,7 +49,7 @@
     "ді Трепенгаусвохе",
     "ді Умляйтунг"
   ],
-  "last_updated": "2026-12-14T04:31:57.744370",
+  "last_updated": "2026-12-14T06:17:57.359476",
   "history": [
     {
       "date": "2026-10-13",
@@ -2028,6 +2028,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-12-14 06:17",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про відсутність заборгованості з квартплати / Antrag auf Mietfreiheitsbescheinigung",
+      "situation": "Використовується для звернення до колишнього орендодавця з метою отримання документа, що підтверджує відсутність боргів за оренду житла."
     }
   ],
   "used_phrases": [
@@ -2190,7 +2196,8 @@
     "Запит на отримання довідки про відсутність судимості для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde",
     "Запит на розстрочення боргу за рахунок від стоматолога / Antrag auf Ratenzahlung beim Zahnarzt",
     "Запит на зустріч із соціальним працівником у центрі зайнятості / Terminanfrage im Jobcenter",
-    "Запит на отримання довідки про відсутність заборгованості з комунальних послуг / Antrag auf Unbedenklichkeitsbescheinigung (Nebenkosten)"
+    "Запит на отримання довідки про відсутність заборгованості з комунальних послуг / Antrag auf Unbedenklichkeitsbescheinigung (Nebenkosten)",
+    "Запит на отримання довідки про відсутність заборгованості з квартплати / Antrag auf Mietfreiheitsbescheinigung"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

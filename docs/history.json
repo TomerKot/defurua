@@ -50,7 +50,7 @@
     "ді Умляйтунг",
     "der Zuspruch"
   ],
-  "last_updated": "2026-12-15T05:36:39.691329",
+  "last_updated": "2026-12-15T08:23:04.089140",
   "history": [
     {
       "date": "2026-10-13",
@@ -2054,6 +2054,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ich bin dann mal weg.",
       "translation": "Я тоді побіжу / Мене вже немає."
+    },
+    {
+      "date": "2026-12-15 08:23",
+      "type": "mistake",
+      "topic": "«Дзвонити» комусь: anrufen чи rufen?",
+      "correct_phrase": "✅ Ich rufe meinen Freund an. (Але поширеною помилкою є використання давального відмінка: Ich rufe meinem Freund)"
     }
   ],
   "used_phrases": [
@@ -2271,7 +2277,8 @@
     "«Користуватися» чи «бути» телефоном: benützen vs. sein",
     "«Сміятися з когось/чогось»: lachen über vs. lachen von",
     "«Пообідати» чи «з'їсти обід»: zu Mittag essen vs. ein Mittagessen machen",
-    "«Грати в» гру чи вид спорту: spielen vs. machen"
+    "«Грати в» гру чи вид спорту: spielen vs. machen",
+    "«Дзвонити» комусь: anrufen чи rufen?"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

@@ -47,9 +47,10 @@
     "der Kater",
     "ді Ґіфт",
     "ді Трепенгаусвохе",
-    "ді Умляйтунг"
+    "ді Умляйтунг",
+    "der Zuspruch"
   ],
-  "last_updated": "2026-12-14T08:14:12.664202",
+  "last_updated": "2026-12-15T01:22:08.832416",
   "history": [
     {
       "date": "2026-10-13",
@@ -2040,6 +2041,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Який переклад речення правильний: \"Ich lerne Deutsch, um Arbeit zu finden\"?",
       "topic": "Дієслова з часткою um...zu"
+    },
+    {
+      "date": "2026-12-15 01:22",
+      "type": "morning_word",
+      "word": "der Zuspruch (die Zusprüche)",
+      "translation": "схвалення, підтримка, попит",
+      "rubric": "Граматика без нудоти (Grammatik)"
     }
   ],
   "used_phrases": [

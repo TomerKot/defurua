@@ -50,7 +50,7 @@
     "ді Умляйтунг",
     "der Zuspruch"
   ],
-  "last_updated": "2026-12-15T08:23:04.089140",
+  "last_updated": "2026-12-15T10:56:59.740535",
   "history": [
     {
       "date": "2026-10-13",
@@ -2060,6 +2060,12 @@
       "type": "mistake",
       "topic": "«Дзвонити» комусь: anrufen чи rufen?",
       "correct_phrase": "✅ Ich rufe meinen Freund an. (Але поширеною помилкою є використання давального відмінка: Ich rufe meinem Freund)"
+    },
+    {
+      "date": "2026-12-15 10:56",
+      "type": "dialogue",
+      "location": "У пекарні / In der Bäckerei",
+      "topic": "Покупка свіжої випічки та кави з собою"
     }
   ],
   "used_phrases": [

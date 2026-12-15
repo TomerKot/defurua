@@ -50,7 +50,7 @@
     "ді Умляйтунг",
     "der Zuspruch"
   ],
-  "last_updated": "2026-12-15T10:56:59.740535",
+  "last_updated": "2026-12-15T12:33:52.885882",
   "history": [
     {
       "date": "2026-10-13",
@@ -2066,6 +2066,12 @@
       "type": "dialogue",
       "location": "У пекарні / In der Bäckerei",
       "topic": "Покупка свіжої випічки та кави з собою"
+    },
+    {
+      "date": "2026-12-15 12:33",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про заробітну плату від роботодавця / Lohnabrechnung anfordern",
+      "situation": "Використовується для офіційного звернення до роботодавця чи бухгалтерії з проханням надіслати дублікат розрахункового листка про заробітну плату."
     }
   ],
   "used_phrases": [
@@ -2231,7 +2237,8 @@
     "Запит на розстрочення боргу за рахунок від стоматолога / Antrag auf Ratenzahlung beim Zahnarzt",
     "Запит на зустріч із соціальним працівником у центрі зайнятості / Terminanfrage im Jobcenter",
     "Запит на отримання довідки про відсутність заборгованості з комунальних послуг / Antrag auf Unbedenklichkeitsbescheinigung (Nebenkosten)",
-    "Запит на отримання довідки про відсутність заборгованості з квартплати / Antrag auf Mietfreiheitsbescheinigung"
+    "Запит на отримання довідки про відсутність заборгованості з квартплати / Antrag auf Mietfreiheitsbescheinigung",
+    "Запит на отримання довідки про заробітну плату від роботодавця / Lohnabrechnung anfordern"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

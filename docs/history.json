@@ -50,7 +50,7 @@
     "ді Умляйтунг",
     "der Zuspruch"
   ],
-  "last_updated": "2026-12-15T01:22:08.832416",
+  "last_updated": "2026-12-15T05:36:39.691329",
   "history": [
     {
       "date": "2026-10-13",
@@ -2048,6 +2048,12 @@
       "word": "der Zuspruch (die Zusprüche)",
       "translation": "схвалення, підтримка, попит",
       "rubric": "Граматика без нудоти (Grammatik)"
+    },
+    {
+      "date": "2026-12-15 05:36",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin dann mal weg.",
+      "translation": "Я тоді побіжу / Мене вже немає."
     }
   ],
   "used_phrases": [
@@ -2096,7 +2102,8 @@
     "Ich bin gespannt!",
     "Ach, mach dir keinen Kopf!",
     "Ich bin dran.",
-    "Macht macht erfinderisch"
+    "Macht macht erfinderisch",
+    "Ich bin dann mal weg."
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

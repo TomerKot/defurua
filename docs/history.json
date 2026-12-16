@@ -48,9 +48,10 @@
     "ді Ґіфт",
     "ді Трепенгаусвохе",
     "ді Умляйтунг",
-    "der Zuspruch"
+    "der Zuspruch",
+    "ді фольмахт"
   ],
-  "last_updated": "2026-12-15T14:23:08.532723",
+  "last_updated": "2026-12-16T02:11:47.175381",
   "history": [
     {
       "date": "2026-10-13",
@@ -2078,6 +2079,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Як віжливо попросити рахунок у німецькому ресторані?",
       "topic": "Розмовна лексика: в ресторані"
+    },
+    {
+      "date": "2026-12-16 02:11",
+      "type": "morning_word",
+      "word": "die Vollmacht, -en",
+      "translation": "довіреність",
+      "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
     }
   ],
   "used_phrases": [

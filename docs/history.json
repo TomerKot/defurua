@@ -51,7 +51,7 @@
     "der Zuspruch",
     "ді фольмахт"
   ],
-  "last_updated": "2026-12-16T03:55:37.181497",
+  "last_updated": "2026-12-16T04:58:34.181097",
   "history": [
     {
       "date": "2026-10-13",
@@ -2092,6 +2092,12 @@
       "type": "afternoon_phrase",
       "phrase": "Macht nichts!",
       "translation": "Нічого страшного! / Дрібниці!"
+    },
+    {
+      "date": "2026-12-16 04:58",
+      "type": "mistake",
+      "topic": "«Вітати» когось: grüßen vs. gratulieren",
+      "correct_phrase": "✅ Ich gratuliere dir zum Geburtstag."
     }
   ],
   "used_phrases": [
@@ -2313,7 +2319,8 @@
     "«Сміятися з когось/чогось»: lachen über vs. lachen von",
     "«Пообідати» чи «з'їсти обід»: zu Mittag essen vs. ein Mittagessen machen",
     "«Грати в» гру чи вид спорту: spielen vs. machen",
-    "«Дзвонити» комусь: anrufen чи rufen?"
+    "«Дзвонити» комусь: anrufen чи rufen?",
+    "«Вітати» когось: grüßen vs. gratulieren"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

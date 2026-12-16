@@ -51,7 +51,7 @@
     "der Zuspruch",
     "ді фольмахт"
   ],
-  "last_updated": "2026-12-16T02:11:47.175381",
+  "last_updated": "2026-12-16T03:55:37.181497",
   "history": [
     {
       "date": "2026-10-13",
@@ -2086,6 +2086,12 @@
       "word": "die Vollmacht, -en",
       "translation": "довіреність",
       "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
+    },
+    {
+      "date": "2026-12-16 03:55",
+      "type": "afternoon_phrase",
+      "phrase": "Macht nichts!",
+      "translation": "Нічого страшного! / Дрібниці!"
     }
   ],
   "used_phrases": [
@@ -2135,7 +2141,8 @@
     "Ach, mach dir keinen Kopf!",
     "Ich bin dran.",
     "Macht macht erfinderisch",
-    "Ich bin dann mal weg."
+    "Ich bin dann mal weg.",
+    "Macht nichts!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

@@ -51,7 +51,7 @@
     "der Zuspruch",
     "ді фольмахт"
   ],
-  "last_updated": "2026-12-16T04:58:34.181097",
+  "last_updated": "2026-12-16T06:44:49.076272",
   "history": [
     {
       "date": "2026-10-13",
@@ -2098,6 +2098,12 @@
       "type": "mistake",
       "topic": "«Вітати» когось: grüßen vs. gratulieren",
       "correct_phrase": "✅ Ich gratuliere dir zum Geburtstag."
+    },
+    {
+      "date": "2026-12-16 06:44",
+      "type": "dialogue",
+      "location": "У громадському транспорті / Im Zug / Bus",
+      "topic": "Запит про зупинку та перевірку розкладу"
     }
   ],
   "used_phrases": [

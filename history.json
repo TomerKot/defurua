@@ -52,7 +52,7 @@
     "ді фольмахт",
     "der Kiez"
   ],
-  "last_updated": "2026-12-17T18:35:15.995716",
+  "last_updated": "2026-12-17T20:27:09.113178",
   "history": [
     {
       "date": "2026-10-13",
@@ -2136,6 +2136,12 @@
       "type": "dialogue",
       "location": "На пошті Deutsche Post / DHL",
       "topic": "Відправлення листа чи посилки"
+    },
+    {
+      "date": "2026-12-17 20:27",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про розмір пенсії / Rentenbescheinigung anfordern",
+      "situation": "Використовується для звернення до Німецького фонду пенсійного страхування (Deutsche Rentenversicherung) з метою отримання довідки про виплати."
     }
   ],
   "used_phrases": [
@@ -2307,7 +2313,8 @@
     "Запит на отримання довідки про відсутність заборгованості з комунальних послуг / Antrag auf Unbedenklichkeitsbescheinigung (Nebenkosten)",
     "Запит на отримання довідки про відсутність заборгованості з квартплати / Antrag auf Mietfreiheitsbescheinigung",
     "Запит на отримання довідки про заробітну плату від роботодавця / Lohnabrechnung anfordern",
-    "Запит на отримання довідки про заробітну плату за останні 12 місяців від колишнього роботодавця / Anforderung der Verdienstbescheinigung"
+    "Запит на отримання довідки про заробітну плату за останні 12 місяців від колишнього роботодавця / Anforderung der Verdienstbescheinigung",
+    "Запит на отримання довідки про розмір пенсії / Rentenbescheinigung anfordern"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

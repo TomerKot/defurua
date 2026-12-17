@@ -52,7 +52,7 @@
     "ді фольмахт",
     "der Kiez"
   ],
-  "last_updated": "2026-12-17T20:27:09.113178",
+  "last_updated": "2026-12-17T22:26:40.279601",
   "history": [
     {
       "date": "2026-10-13",
@@ -2142,6 +2142,12 @@
       "type": "musterbrief",
       "topic": "Запит на отримання довідки про розмір пенсії / Rentenbescheinigung anfordern",
       "situation": "Використовується для звернення до Німецького фонду пенсійного страхування (Deutsche Rentenversicherung) з метою отримання довідки про виплати."
+    },
+    {
+      "date": "2026-12-17 22:26",
+      "type": "afternoon_phrase",
+      "phrase": "Schönen Tag noch!",
+      "translation": "Гарного вам дня!"
     }
   ],
   "used_phrases": [
@@ -2192,7 +2198,8 @@
     "Ich bin dran.",
     "Macht macht erfinderisch",
     "Ich bin dann mal weg.",
-    "Macht nichts!"
+    "Macht nichts!",
+    "Schönen Tag noch!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

@@ -52,7 +52,7 @@
     "ді фольмахт",
     "der Kiez"
   ],
-  "last_updated": "2026-12-17T12:50:14.332466",
+  "last_updated": "2026-12-17T18:35:15.995716",
   "history": [
     {
       "date": "2026-10-13",
@@ -2130,6 +2130,12 @@
       "word": "der Kiez (-e)",
       "translation": "район, мікрорайон, своя тусовка",
       "rubric": "Розмовна мова та сленг (Umgangssprache)"
+    },
+    {
+      "date": "2026-12-17 18:35",
+      "type": "dialogue",
+      "location": "На пошті Deutsche Post / DHL",
+      "topic": "Відправлення листа чи посилки"
     }
   ],
   "used_phrases": [
@@ -2386,6 +2392,7 @@
     "У ремонтній майстерні взуття / Beim Schuster",
     "У приймальної комісії спортклубу / Im Sportverein",
     "У під'їзді / Im Treppenhaus",
-    "У слюсаря або майстерні з виготовлення ключів / Beim Schlüsseldienst"
+    "У слюсаря або майстерні з виготовлення ключів / Beim Schlüsseldienst",
+    "На пошті Deutsche Post / DHL"
   ]
 }

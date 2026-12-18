@@ -50,9 +50,10 @@
     "ді Умляйтунг",
     "der Zuspruch",
     "ді фольмахт",
-    "der Kiez"
+    "der Kiez",
+    "das Kleingeld"
   ],
-  "last_updated": "2026-12-17T22:26:40.279601",
+  "last_updated": "2026-12-18T12:29:39.787983",
   "history": [
     {
       "date": "2026-10-13",
@@ -2148,6 +2149,13 @@
       "type": "afternoon_phrase",
       "phrase": "Schönen Tag noch!",
       "translation": "Гарного вам дня!"
+    },
+    {
+      "date": "2026-12-18 12:29",
+      "type": "morning_word",
+      "word": "das Kleingeld (nur Sg.)",
+      "translation": "дрібні гроші / монети",
+      "rubric": "Побут та щоденне життя (Alltag)"
     }
   ],
   "used_phrases": [

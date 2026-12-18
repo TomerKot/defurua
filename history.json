@@ -53,7 +53,7 @@
     "der Kiez",
     "das Kleingeld"
   ],
-  "last_updated": "2026-12-18T12:29:39.787983",
+  "last_updated": "2026-12-18T15:17:28.530995",
   "history": [
     {
       "date": "2026-10-13",
@@ -2156,6 +2156,12 @@
       "word": "das Kleingeld (nur Sg.)",
       "translation": "дрібні гроші / монети",
       "rubric": "Побут та щоденне життя (Alltag)"
+    },
+    {
+      "date": "2026-12-18 15:17",
+      "type": "afternoon_phrase",
+      "phrase": "Ich bin genervt!",
+      "translation": "Я дратуюся! / Мене це дратує!"
     }
   ],
   "used_phrases": [
@@ -2207,7 +2213,8 @@
     "Macht macht erfinderisch",
     "Ich bin dann mal weg.",
     "Macht nichts!",
-    "Schönen Tag noch!"
+    "Schönen Tag noch!",
+    "Ich bin genervt!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

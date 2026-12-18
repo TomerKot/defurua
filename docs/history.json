@@ -53,7 +53,7 @@
     "der Kiez",
     "das Kleingeld"
   ],
-  "last_updated": "2026-12-18T18:17:44.663852",
+  "last_updated": "2026-12-18T20:26:41.348195",
   "history": [
     {
       "date": "2026-10-13",
@@ -2174,6 +2174,12 @@
       "type": "dialogue",
       "location": "У секонд-хенді / Im Second-Hand-Laden",
       "topic": "Пошук теж зимової куртки та питання про оплату карткою"
+    },
+    {
+      "date": "2026-12-18 20:26",
+      "type": "musterbrief",
+      "topic": "Запит на запис на прийом до офтальмолога / Terminanfrage beim Augenarzt",
+      "situation": "Використовується для письмового запису на консультацію або обстеження до лікаря-офтальмолога, якщо не вдається додзвонитися."
     }
   ],
   "used_phrases": [
@@ -2348,7 +2354,8 @@
     "Запит на отримання довідки про відсутність заборгованості з квартплати / Antrag auf Mietfreiheitsbescheinigung",
     "Запит на отримання довідки про заробітну плату від роботодавця / Lohnabrechnung anfordern",
     "Запит на отримання довідки про заробітну плату за останні 12 місяців від колишнього роботодавця / Anforderung der Verdienstbescheinigung",
-    "Запит на отримання довідки про розмір пенсії / Rentenbescheinigung anfordern"
+    "Запит на отримання довідки про розмір пенсії / Rentenbescheinigung anfordern",
+    "Запит на запис на прийом до офтальмолога / Terminanfrage beim Augenarzt"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

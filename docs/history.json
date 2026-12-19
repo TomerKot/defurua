@@ -54,7 +54,7 @@
     "das Kleingeld",
     "ді Кервохе"
   ],
-  "last_updated": "2026-12-19T15:44:17.500916",
+  "last_updated": "2026-12-19T17:48:13.039279",
   "history": [
     {
       "date": "2026-10-13",
@@ -2206,6 +2206,12 @@
       "type": "mistake",
       "topic": "«Вивчати» мову чи предмет: lernen vs. studieren",
       "correct_phrase": "✅ Ich lerne Deutsch."
+    },
+    {
+      "date": "2026-12-19 17:48",
+      "type": "dialogue",
+      "location": "У секонд-хенді / Im Second-Hand-Laden",
+      "topic": "Питання про можливість оплати карткою"
     }
   ],
   "used_phrases": [

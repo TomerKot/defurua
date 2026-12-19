@@ -54,7 +54,7 @@
     "das Kleingeld",
     "ді Кервохе"
   ],
-  "last_updated": "2026-12-19T11:51:28.112410",
+  "last_updated": "2026-12-19T14:36:01.903178",
   "history": [
     {
       "date": "2026-10-13",
@@ -2194,6 +2194,12 @@
       "word": "die Kehrwoche",
       "translation": "черга прибирання під'їзду",
       "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
+    },
+    {
+      "date": "2026-12-19 14:36",
+      "type": "afternoon_phrase",
+      "phrase": "Schade drum!",
+      "translation": "Шкода цього!"
     }
   ],
   "used_phrases": [
@@ -2246,7 +2252,8 @@
     "Ich bin dann mal weg.",
     "Macht nichts!",
     "Schönen Tag noch!",
-    "Ich bin genervt!"
+    "Ich bin genervt!",
+    "Schade drum!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

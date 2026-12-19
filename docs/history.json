@@ -51,9 +51,10 @@
     "der Zuspruch",
     "ді фольмахт",
     "der Kiez",
-    "das Kleingeld"
+    "das Kleingeld",
+    "ді Кервохе"
   ],
-  "last_updated": "2026-12-18T22:23:52.653664",
+  "last_updated": "2026-12-19T11:51:28.112410",
   "history": [
     {
       "date": "2026-10-13",
@@ -2186,6 +2187,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Що означає речення: «Das Bild hängt an der Wand»?",
       "topic": "Розрізнення дієслів hängen"
+    },
+    {
+      "date": "2026-12-19 11:51",
+      "type": "morning_word",
+      "word": "die Kehrwoche",
+      "translation": "черга прибирання під'їзду",
+      "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
     }
   ],
   "used_phrases": [

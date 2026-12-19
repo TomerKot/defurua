@@ -54,7 +54,7 @@
     "das Kleingeld",
     "ді Кервохе"
   ],
-  "last_updated": "2026-12-19T14:36:01.903178",
+  "last_updated": "2026-12-19T15:44:17.500916",
   "history": [
     {
       "date": "2026-10-13",
@@ -2200,6 +2200,12 @@
       "type": "afternoon_phrase",
       "phrase": "Schade drum!",
       "translation": "Шкода цього!"
+    },
+    {
+      "date": "2026-12-19 15:44",
+      "type": "mistake",
+      "topic": "«Вивчати» мову чи предмет: lernen vs. studieren",
+      "correct_phrase": "✅ Ich lerne Deutsch."
     }
   ],
   "used_phrases": [
@@ -2432,7 +2438,8 @@
     "«Грати в» гру чи вид спорту: spielen vs. machen",
     "«Дзвонити» комусь: anrufen чи rufen?",
     "«Вітати» когось: grüßen vs. gratulieren",
-    "«Знайомитися» чи «зустрічатися»: kennenlernen vs. treffen"
+    "«Знайомитися» чи «зустрічатися»: kennenlernen vs. treffen",
+    "«Вивчати» мову чи предмет: lernen vs. studieren"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

@@ -55,7 +55,7 @@
     "ді Кервохе",
     "ді Фріст"
   ],
-  "last_updated": "2026-12-20T15:59:43.076414",
+  "last_updated": "2026-12-20T17:54:12.300014",
   "history": [
     {
       "date": "2026-10-13",
@@ -2244,6 +2244,12 @@
       "type": "mistake",
       "topic": "«Запалювати» чи «увімкнути»: anmachen чи einschalten?",
       "correct_phrase": "✅ Ich schalte das Licht ein und schalte den Fernseher ein (або маю розмовне anmachen)."
+    },
+    {
+      "date": "2026-12-20 17:54",
+      "type": "dialogue",
+      "location": "У секонд-хенді / Im Second-Hand-Laden",
+      "topic": "Пошук куртки та питання про знижку"
     }
   ],
   "used_phrases": [

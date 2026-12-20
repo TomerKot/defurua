@@ -55,7 +55,7 @@
     "ді Кервохе",
     "ді Фріст"
   ],
-  "last_updated": "2026-12-20T11:57:20.264279",
+  "last_updated": "2026-12-20T14:47:48.849268",
   "history": [
     {
       "date": "2026-10-13",
@@ -2232,6 +2232,12 @@
       "word": "die Frist, -en",
       "translation": "термін (граничний час для виконання чогось)",
       "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
+    },
+    {
+      "date": "2026-12-20 14:47",
+      "type": "afternoon_phrase",
+      "phrase": "Wie viel kriegst du von mir?",
+      "translation": "Скільки я тобі винен?"
     }
   ],
   "used_phrases": [
@@ -2285,7 +2291,8 @@
     "Macht nichts!",
     "Schönen Tag noch!",
     "Ich bin genervt!",
-    "Schade drum!"
+    "Schade drum!",
+    "Wie viel kriegst du von mir?"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

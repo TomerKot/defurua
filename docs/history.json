@@ -55,7 +55,7 @@
     "ді Кервохе",
     "ді Фріст"
   ],
-  "last_updated": "2026-12-20T14:47:48.849268",
+  "last_updated": "2026-12-20T15:59:43.076414",
   "history": [
     {
       "date": "2026-10-13",
@@ -2238,6 +2238,12 @@
       "type": "afternoon_phrase",
       "phrase": "Wie viel kriegst du von mir?",
       "translation": "Скільки я тобі винен?"
+    },
+    {
+      "date": "2026-12-20 15:59",
+      "type": "mistake",
+      "topic": "«Запалювати» чи «увімкнути»: anmachen чи einschalten?",
+      "correct_phrase": "✅ Ich schalte das Licht ein und schalte den Fernseher ein (або маю розмовне anmachen)."
     }
   ],
   "used_phrases": [
@@ -2474,7 +2480,8 @@
     "«Дзвонити» комусь: anrufen чи rufen?",
     "«Вітати» когось: grüßen vs. gratulieren",
     "«Знайомитися» чи «зустрічатися»: kennenlernen vs. treffen",
-    "«Вивчати» мову чи предмет: lernen vs. studieren"
+    "«Вивчати» мову чи предмет: lernen vs. studieren",
+    "«Запалювати» чи «увімкнути»: anmachen чи einschalten?"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

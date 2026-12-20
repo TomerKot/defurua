@@ -55,7 +55,7 @@
     "ді Кервохе",
     "ді Фріст"
   ],
-  "last_updated": "2026-12-20T17:54:12.300014",
+  "last_updated": "2026-12-20T19:54:28.914604",
   "history": [
     {
       "date": "2026-10-13",
@@ -2250,6 +2250,12 @@
       "type": "dialogue",
       "location": "У секонд-хенді / Im Second-Hand-Laden",
       "topic": "Пошук куртки та питання про знижку"
+    },
+    {
+      "date": "2026-12-20 19:54",
+      "type": "musterbrief",
+      "topic": "Запит на зустріч із соціальним працівником у Jobcenter / Terminanfrage im Jobcenter",
+      "situation": "Використовується для узгодження часу особистого візиту до центру зайнятості з метою вирішення питань щодо інтеграції чи виплат."
     }
   ],
   "used_phrases": [
@@ -2430,7 +2436,8 @@
     "Запит на отримання довідки про заробітну плату за останні 12 місяців від колишнього роботодавця / Anforderung der Verdienstbescheinigung",
     "Запит на отримання довідки про розмір пенсії / Rentenbescheinigung anfordern",
     "Запит на запис на прийом до офтальмолога / Terminanfrage beim Augenarzt",
-    "Розірвання договору на страхування цивільної відповідальності власників транспортних засобів / Kfz-Haftpflichtversicherung kündigen"
+    "Розірвання договору на страхування цивільної відповідальності власників транспортних засобів / Kfz-Haftpflichtversicherung kündigen",
+    "Запит на зустріч із соціальним працівником у Jobcenter / Terminanfrage im Jobcenter"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

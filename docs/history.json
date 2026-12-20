@@ -52,9 +52,10 @@
     "ді фольмахт",
     "der Kiez",
     "das Kleingeld",
-    "ді Кервохе"
+    "ді Кервохе",
+    "ді Фріст"
   ],
-  "last_updated": "2026-12-19T21:38:52.346270",
+  "last_updated": "2026-12-20T11:57:20.264279",
   "history": [
     {
       "date": "2026-10-13",
@@ -2224,6 +2225,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Яке закінчення матиме прикметник у реченні: \"Ich danke dir für gut__ Rat\"?",
       "topic": "Прикметники без артикля в Dativ"
+    },
+    {
+      "date": "2026-12-20 11:57",
+      "type": "morning_word",
+      "word": "die Frist, -en",
+      "translation": "термін (граничний час для виконання чогось)",
+      "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
     }
   ],
   "used_phrases": [

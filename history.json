@@ -56,7 +56,7 @@
     "ді Фріст",
     "дер Касенбон"
   ],
-  "last_updated": "2026-12-21T18:10:45.579207",
+  "last_updated": "2026-12-21T20:06:45.546025",
   "history": [
     {
       "date": "2026-10-13",
@@ -2276,6 +2276,12 @@
       "type": "afternoon_phrase",
       "phrase": "Das geht in Ordnung.",
       "translation": "Це підходить / Це прийнятно / Домовлено."
+    },
+    {
+      "date": "2026-12-21 20:06",
+      "type": "mistake",
+      "topic": "«Повернутися» додому: zurückkehren vs. heimkehren",
+      "correct_phrase": "✅ Ich kehre nach Hause heim (або: Ich komme nach Hause zurück)"
     }
   ],
   "used_phrases": [
@@ -2516,7 +2522,8 @@
     "«Вітати» когось: grüßen vs. gratulieren",
     "«Знайомитися» чи «зустрічатися»: kennenlernen vs. treffen",
     "«Вивчати» мову чи предмет: lernen vs. studieren",
-    "«Запалювати» чи «увімкнути»: anmachen чи einschalten?"
+    "«Запалювати» чи «увімкнути»: anmachen чи einschalten?",
+    "«Повернутися» додому: zurückkehren vs. heimkehren"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

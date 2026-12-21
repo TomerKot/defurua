@@ -53,9 +53,10 @@
     "der Kiez",
     "das Kleingeld",
     "ді Кервохе",
-    "ді Фріст"
+    "ді Фріст",
+    "дер Касенбон"
   ],
-  "last_updated": "2026-12-20T21:53:46.821331",
+  "last_updated": "2026-12-21T14:54:52.663509",
   "history": [
     {
       "date": "2026-10-13",
@@ -2262,6 +2263,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Що означає розмовне дієслово «umfahren» з наголосом на корінь (fahren)?",
       "topic": "Дієслова з префіксами через та без"
+    },
+    {
+      "date": "2026-12-21 14:54",
+      "type": "morning_word",
+      "word": "der Kassenbon (-s)",
+      "translation": "касовий чек",
+      "rubric": "Побут та щоденне життя (Alltag)"
     }
   ],
   "used_phrases": [

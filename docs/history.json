@@ -56,7 +56,7 @@
     "ді Фріст",
     "дер Касенбон"
   ],
-  "last_updated": "2026-12-21T14:54:52.663509",
+  "last_updated": "2026-12-21T18:10:45.579207",
   "history": [
     {
       "date": "2026-10-13",
@@ -2270,6 +2270,12 @@
       "word": "der Kassenbon (-s)",
       "translation": "касовий чек",
       "rubric": "Побут та щоденне життя (Alltag)"
+    },
+    {
+      "date": "2026-12-21 18:10",
+      "type": "afternoon_phrase",
+      "phrase": "Das geht in Ordnung.",
+      "translation": "Це підходить / Це прийнятно / Домовлено."
     }
   ],
   "used_phrases": [
@@ -2324,7 +2330,8 @@
     "Schönen Tag noch!",
     "Ich bin genervt!",
     "Schade drum!",
-    "Wie viel kriegst du von mir?"
+    "Wie viel kriegst du von mir?",
+    "Das geht in Ordnung."
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

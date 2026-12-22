@@ -57,7 +57,7 @@
     "дер Касенбон",
     "der Gutschein"
   ],
-  "last_updated": "2026-12-22T13:51:16.561103",
+  "last_updated": "2026-12-22T16:07:18.566353",
   "history": [
     {
       "date": "2026-10-13",
@@ -2308,6 +2308,12 @@
       "word": "der Gutschein (-e)",
       "translation": "подарунковий сертифікат, купон",
       "rubric": "Граматика без нудоти (Grammatik)"
+    },
+    {
+      "date": "2026-12-22 16:07",
+      "type": "afternoon_phrase",
+      "phrase": "Macht zusammen fünf Euro",
+      "translation": "Разом виходить п'ять євро"
     }
   ],
   "used_phrases": [
@@ -2363,7 +2369,8 @@
     "Ich bin genervt!",
     "Schade drum!",
     "Wie viel kriegst du von mir?",
-    "Das geht in Ordnung."
+    "Das geht in Ordnung.",
+    "Macht zusammen fünf Euro"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

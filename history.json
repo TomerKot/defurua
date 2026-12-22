@@ -54,9 +54,10 @@
     "das Kleingeld",
     "ді Кервохе",
     "ді Фріст",
-    "дер Касенбон"
+    "дер Касенбон",
+    "der Gutschein"
   ],
-  "last_updated": "2026-12-22T00:58:45.717487",
+  "last_updated": "2026-12-22T13:51:16.561103",
   "history": [
     {
       "date": "2026-10-13",
@@ -2300,6 +2301,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Яке слово треба використати у питанні: „... interessierst du dich?“ (Чим ти цікавишся?)",
       "topic": "Дієслова з відносними займенниками wo-"
+    },
+    {
+      "date": "2026-12-22 13:51",
+      "type": "morning_word",
+      "word": "der Gutschein (-e)",
+      "translation": "подарунковий сертифікат, купон",
+      "rubric": "Граматика без нудоти (Grammatik)"
     }
   ],
   "used_phrases": [

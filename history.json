@@ -57,7 +57,7 @@
     "дер Касенбон",
     "der Gutschein"
   ],
-  "last_updated": "2026-12-22T16:07:18.566353",
+  "last_updated": "2026-12-22T17:53:12.031232",
   "history": [
     {
       "date": "2026-10-13",
@@ -2314,6 +2314,12 @@
       "type": "afternoon_phrase",
       "phrase": "Macht zusammen fünf Euro",
       "translation": "Разом виходить п'ять євро"
+    },
+    {
+      "date": "2026-12-22 17:53",
+      "type": "mistake",
+      "topic": "«Сумувати» за кимось: vermissen vs. sich sehnen",
+      "correct_phrase": "✅ Ich vermisse dich. / Ich sehne mich nach dir."
     }
   ],
   "used_phrases": [
@@ -2558,7 +2564,8 @@
     "«Знайомитися» чи «зустрічатися»: kennenlernen vs. treffen",
     "«Вивчати» мову чи предмет: lernen vs. studieren",
     "«Запалювати» чи «увімкнути»: anmachen чи einschalten?",
-    "«Повернутися» додому: zurückkehren vs. heimkehren"
+    "«Повернутися» додому: zurückkehren vs. heimkehren",
+    "«Сумувати» за кимось: vermissen vs. sich sehnen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

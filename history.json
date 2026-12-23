@@ -58,7 +58,7 @@
     "der Gutschein",
     "ді Логнабрехнунґ"
   ],
-  "last_updated": "2026-12-23T19:40:37.878815",
+  "last_updated": "2026-12-23T21:12:16.597814",
   "history": [
     {
       "date": "2026-10-13",
@@ -2358,6 +2358,12 @@
       "type": "dialogue",
       "location": "У секонд-хенді / Im Second-Hand-Laden",
       "topic": "Питання про знижку через невеликий дефект"
+    },
+    {
+      "date": "2026-12-23 21:12",
+      "type": "musterbrief",
+      "topic": "Зміна банківських реквізитів / Mitteilung über neue Bankverbindung",
+      "situation": "Використовується для повідомлення компанії, банку чи відомства про нові реквізити вашого банківського рахунку (IBAN)."
     }
   ],
   "used_phrases": [
@@ -2546,7 +2552,8 @@
     "Розірвання договору на страхування цивільної відповідальності власників транспортних засобів / Kfz-Haftpflichtversicherung kündigen",
     "Запит на зустріч із соціальним працівником у Jobcenter / Terminanfrage im Jobcenter",
     "Запит на прийом у відомстві у справах іноземців / Terminanfrage bei der Ausländerbehörde",
-    "Запит на прийом до відомства у справах громадян / Terminanfrage im Bürgeramt"
+    "Запит на прийом до відомства у справах громадян / Terminanfrage im Bürgeramt",
+    "Зміна банківських реквізитів / Mitteilung über neue Bankverbindung"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

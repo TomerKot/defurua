@@ -58,7 +58,7 @@
     "der Gutschein",
     "ді Логнабрехнунґ"
   ],
-  "last_updated": "2026-12-23T15:58:55.967106",
+  "last_updated": "2026-12-23T17:47:01.911718",
   "history": [
     {
       "date": "2026-10-13",
@@ -2346,6 +2346,12 @@
       "type": "afternoon_phrase",
       "phrase": "Schön wär's!",
       "translation": "Було б чудово! / Етхем би так!"
+    },
+    {
+      "date": "2026-12-23 17:47",
+      "type": "mistake",
+      "topic": "«Витрачати» час чи гроші: verbringen vs. ausgeben",
+      "correct_phrase": "✅ Ich gebe viel Geld für Kleidung aus."
     }
   ],
   "used_phrases": [
@@ -2593,7 +2599,8 @@
     "«Вивчати» мову чи предмет: lernen vs. studieren",
     "«Запалювати» чи «увімкнути»: anmachen чи einschalten?",
     "«Повернутися» додому: zurückkehren vs. heimkehren",
-    "«Сумувати» за кимось: vermissen vs. sich sehnen"
+    "«Сумувати» за кимось: vermissen vs. sich sehnen",
+    "«Витрачати» час чи гроші: verbringen vs. ausgeben"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

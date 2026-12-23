@@ -58,7 +58,7 @@
     "der Gutschein",
     "ді Логнабрехнунґ"
   ],
-  "last_updated": "2026-12-23T17:47:01.911718",
+  "last_updated": "2026-12-23T19:40:37.878815",
   "history": [
     {
       "date": "2026-10-13",
@@ -2352,6 +2352,12 @@
       "type": "mistake",
       "topic": "«Витрачати» час чи гроші: verbringen vs. ausgeben",
       "correct_phrase": "✅ Ich gebe viel Geld für Kleidung aus."
+    },
+    {
+      "date": "2026-12-23 19:40",
+      "type": "dialogue",
+      "location": "У секонд-хенді / Im Second-Hand-Laden",
+      "topic": "Питання про знижку через невеликий дефект"
     }
   ],
   "used_phrases": [

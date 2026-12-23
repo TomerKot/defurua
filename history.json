@@ -58,7 +58,7 @@
     "der Gutschein",
     "ді Логнабрехнунґ"
   ],
-  "last_updated": "2026-12-23T13:33:48.895471",
+  "last_updated": "2026-12-23T15:58:55.967106",
   "history": [
     {
       "date": "2026-10-13",
@@ -2340,6 +2340,12 @@
       "word": "die Lohnabrechnung, -en",
       "translation": "розрахунковий лист (заробітної плати)",
       "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
+    },
+    {
+      "date": "2026-12-23 15:58",
+      "type": "afternoon_phrase",
+      "phrase": "Schön wär's!",
+      "translation": "Було б чудово! / Етхем би так!"
     }
   ],
   "used_phrases": [
@@ -2396,7 +2402,8 @@
     "Schade drum!",
     "Wie viel kriegst du von mir?",
     "Das geht in Ordnung.",
-    "Macht zusammen fünf Euro"
+    "Macht zusammen fünf Euro",
+    "Schön wär's!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

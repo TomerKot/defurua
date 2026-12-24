@@ -59,7 +59,7 @@
     "ді Логнабрехнунґ",
     "der Ohrwurm"
   ],
-  "last_updated": "2026-12-24T19:38:06.477583",
+  "last_updated": "2026-12-24T21:13:16.468951",
   "history": [
     {
       "date": "2026-10-13",
@@ -2396,6 +2396,12 @@
       "type": "dialogue",
       "location": "На дитячому майданчику / Auf dem Spielplatz",
       "topic": "Знайомство батьків та дозвілля дітей"
+    },
+    {
+      "date": "2026-12-24 21:13",
+      "type": "musterbrief",
+      "topic": "Повідомлення про зміну адреси проживання / Mitteilung über die neue Anschrift",
+      "situation": "Використовується для своєчасного інформування контрагентів, страхових компаній чи банків про переїзд та нову адресу."
     }
   ],
   "used_phrases": [
@@ -2587,7 +2593,8 @@
     "Запит на зустріч із соціальним працівником у Jobcenter / Terminanfrage im Jobcenter",
     "Запит на прийом у відомстві у справах іноземців / Terminanfrage bei der Ausländerbehörde",
     "Запит на прийом до відомства у справах громадян / Terminanfrage im Bürgeramt",
-    "Зміна банківських реквізитів / Mitteilung über neue Bankverbindung"
+    "Зміна банківських реквізитів / Mitteilung über neue Bankverbindung",
+    "Повідомлення про зміну адреси проживання / Mitteilung über die neue Anschrift"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

@@ -59,7 +59,7 @@
     "ді Логнабрехнунґ",
     "der Ohrwurm"
   ],
-  "last_updated": "2026-12-24T13:40:56.782571",
+  "last_updated": "2026-12-24T15:54:00.594483",
   "history": [
     {
       "date": "2026-10-13",
@@ -2378,6 +2378,12 @@
       "word": "der Ohrwurm (-würmer)",
       "translation": "надокучлива мелодія, яка засіла в голові",
       "rubric": "Розмовна мова та сленг (Umgangssprache)"
+    },
+    {
+      "date": "2026-12-24 15:54",
+      "type": "afternoon_phrase",
+      "phrase": "Macht macht Arbeit!",
+      "translation": "Влада додає клопоту! / Керівництво створює роботу!"
     }
   ],
   "used_phrases": [
@@ -2435,7 +2441,8 @@
     "Wie viel kriegst du von mir?",
     "Das geht in Ordnung.",
     "Macht zusammen fünf Euro",
-    "Schön wär's!"
+    "Schön wär's!",
+    "Macht macht Arbeit!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

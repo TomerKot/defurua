@@ -59,7 +59,7 @@
     "ді Логнабрехнунґ",
     "der Ohrwurm"
   ],
-  "last_updated": "2026-12-24T17:35:43.865317",
+  "last_updated": "2026-12-24T19:38:06.477583",
   "history": [
     {
       "date": "2026-10-13",
@@ -2390,6 +2390,12 @@
       "type": "mistake",
       "topic": "«Фотографувати» чи «робити знімок»: fotografieren vs. ein Foto machen",
       "correct_phrase": "✅ Ich will ein Foto machen / Ich will fotografieren."
+    },
+    {
+      "date": "2026-12-24 19:38",
+      "type": "dialogue",
+      "location": "На дитячому майданчику / Auf dem Spielplatz",
+      "topic": "Знайомство батьків та дозвілля дітей"
     }
   ],
   "used_phrases": [
@@ -2674,6 +2680,7 @@
     "У приймальної комісії спортклубу / Im Sportverein",
     "У під'їзді / Im Treppenhaus",
     "У слюсаря або майстерні з виготовлення ключів / Beim Schlüsseldienst",
-    "На пошті Deutsche Post / DHL"
+    "На пошті Deutsche Post / DHL",
+    "На дитячому майданчику / Auf dem Spielplatz"
   ]
 }

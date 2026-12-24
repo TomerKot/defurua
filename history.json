@@ -59,7 +59,7 @@
     "ді Логнабрехнунґ",
     "der Ohrwurm"
   ],
-  "last_updated": "2026-12-24T15:54:00.594483",
+  "last_updated": "2026-12-24T17:35:43.865317",
   "history": [
     {
       "date": "2026-10-13",
@@ -2384,6 +2384,12 @@
       "type": "afternoon_phrase",
       "phrase": "Macht macht Arbeit!",
       "translation": "Влада додає клопоту! / Керівництво створює роботу!"
+    },
+    {
+      "date": "2026-12-24 17:35",
+      "type": "mistake",
+      "topic": "«Фотографувати» чи «робити знімок»: fotografieren vs. ein Foto machen",
+      "correct_phrase": "✅ Ich will ein Foto machen / Ich will fotografieren."
     }
   ],
   "used_phrases": [
@@ -2635,7 +2641,8 @@
     "«Запалювати» чи «увімкнути»: anmachen чи einschalten?",
     "«Повернутися» додому: zurückkehren vs. heimkehren",
     "«Сумувати» за кимось: vermissen vs. sich sehnen",
-    "«Витрачати» час чи гроші: verbringen vs. ausgeben"
+    "«Витрачати» час чи гроші: verbringen vs. ausgeben",
+    "«Фотографувати» чи «робити знімок»: fotografieren vs. ein Foto machen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

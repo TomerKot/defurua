@@ -60,7 +60,7 @@
     "der Ohrwurm",
     "дас Ґіфт"
   ],
-  "last_updated": "2026-12-25T15:57:06.687448",
+  "last_updated": "2026-12-25T17:31:36.485012",
   "history": [
     {
       "date": "2026-10-13",
@@ -2422,6 +2422,12 @@
       "type": "afternoon_phrase",
       "phrase": "Schönen Feierabend noch!",
       "translation": "Гарного вам закінчення робочого дня!"
+    },
+    {
+      "date": "2026-12-25 17:31",
+      "type": "mistake",
+      "topic": "«Чекати» на когось: warten vs. erwarten",
+      "correct_phrase": "✅ Ich warte auf dich."
     }
   ],
   "used_phrases": [
@@ -2677,7 +2683,8 @@
     "«Повернутися» додому: zurückkehren vs. heimkehren",
     "«Сумувати» за кимось: vermissen vs. sich sehnen",
     "«Витрачати» час чи гроші: verbringen vs. ausgeben",
-    "«Фотографувати» чи «робити знімок»: fotografieren vs. ein Foto machen"
+    "«Фотографувати» чи «робити знімок»: fotografieren vs. ein Foto machen",
+    "«Чекати» на когось: warten vs. erwarten"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

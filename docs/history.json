@@ -60,7 +60,7 @@
     "der Ohrwurm",
     "дас Ґіфт"
   ],
-  "last_updated": "2026-12-25T17:31:36.485012",
+  "last_updated": "2026-12-25T19:27:15.541044",
   "history": [
     {
       "date": "2026-10-13",
@@ -2428,6 +2428,12 @@
       "type": "mistake",
       "topic": "«Чекати» на когось: warten vs. erwarten",
       "correct_phrase": "✅ Ich warte auf dich."
+    },
+    {
+      "date": "2026-12-25 19:27",
+      "type": "dialogue",
+      "location": "У секонд-хенді / Im Second-Hand-Laden",
+      "topic": "Питання про можливість оплати карткою"
     }
   ],
   "used_phrases": [

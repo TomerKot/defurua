@@ -60,7 +60,7 @@
     "der Ohrwurm",
     "дас Ґіфт"
   ],
-  "last_updated": "2026-12-25T19:27:15.541044",
+  "last_updated": "2026-12-25T21:14:41.217359",
   "history": [
     {
       "date": "2026-10-13",
@@ -2434,6 +2434,12 @@
       "type": "dialogue",
       "location": "У секонд-хенді / Im Second-Hand-Laden",
       "topic": "Питання про можливість оплати карткою"
+    },
+    {
+      "date": "2026-12-25 21:14",
+      "type": "musterbrief",
+      "topic": "Повідомлення про поважну відсутність дитини в школі / Entschuldigung für das Schulkind",
+      "situation": "Використовується для письмового виправдання пропуску занять дитиною через хворобу чи інші поважні причини."
     }
   ],
   "used_phrases": [
@@ -2628,7 +2634,8 @@
     "Запит на прийом у відомстві у справах іноземців / Terminanfrage bei der Ausländerbehörde",
     "Запит на прийом до відомства у справах громадян / Terminanfrage im Bürgeramt",
     "Зміна банківських реквізитів / Mitteilung über neue Bankverbindung",
-    "Повідомлення про зміну адреси проживання / Mitteilung über die neue Anschrift"
+    "Повідомлення про зміну адреси проживання / Mitteilung über die neue Anschrift",
+    "Повідомлення про поважну відсутність дитини в школі / Entschuldigung für das Schulkind"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

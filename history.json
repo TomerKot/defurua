@@ -57,9 +57,10 @@
     "дер Касенбон",
     "der Gutschein",
     "ді Логнабрехнунґ",
-    "der Ohrwurm"
+    "der Ohrwurm",
+    "дас Ґіфт"
   ],
-  "last_updated": "2026-12-24T23:13:04.343813",
+  "last_updated": "2026-12-25T13:31:07.726127",
   "history": [
     {
       "date": "2026-10-13",
@@ -2408,6 +2409,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Що означає вираз \"sich die Haare schneiden lassen\"?",
       "topic": "Функціональне дієслово lassen"
+    },
+    {
+      "date": "2026-12-25 13:31",
+      "type": "morning_word",
+      "word": "das Gift (die Gifte)",
+      "translation": "отрута",
+      "rubric": "Типові помилки українців (Typische Fehler)"
     }
   ],
   "used_phrases": [

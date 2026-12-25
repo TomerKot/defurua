@@ -60,7 +60,7 @@
     "der Ohrwurm",
     "дас Ґіфт"
   ],
-  "last_updated": "2026-12-25T13:31:07.726127",
+  "last_updated": "2026-12-25T15:57:06.687448",
   "history": [
     {
       "date": "2026-10-13",
@@ -2416,6 +2416,12 @@
       "word": "das Gift (die Gifte)",
       "translation": "отрута",
       "rubric": "Типові помилки українців (Typische Fehler)"
+    },
+    {
+      "date": "2026-12-25 15:57",
+      "type": "afternoon_phrase",
+      "phrase": "Schönen Feierabend noch!",
+      "translation": "Гарного вам закінчення робочого дня!"
     }
   ],
   "used_phrases": [
@@ -2474,7 +2480,8 @@
     "Das geht in Ordnung.",
     "Macht zusammen fünf Euro",
     "Schön wär's!",
-    "Macht macht Arbeit!"
+    "Macht macht Arbeit!",
+    "Schönen Feierabend noch!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

@@ -58,9 +58,10 @@
     "der Gutschein",
     "ді Логнабрехнунґ",
     "der Ohrwurm",
-    "дас Ґіфт"
+    "дас Ґіфт",
+    "jemanden auf die Palme bringen"
   ],
-  "last_updated": "2026-12-25T23:10:27.434686",
+  "last_updated": "2026-12-26T12:50:05.519886",
   "history": [
     {
       "date": "2026-10-13",
@@ -2446,6 +2447,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Яке закінчення правильне? Ich trinke gern Kaffee mit kalt___ Milch.",
       "topic": "Відмінювання прикметників після нульового артикля"
+    },
+    {
+      "date": "2026-12-26 12:50",
+      "type": "morning_word",
+      "word": "jemanden auf die Palme bringen",
+      "translation": "водити когось до білого каліття, дратувати",
+      "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
     }
   ],
   "used_phrases": [

@@ -61,7 +61,7 @@
     "дас Ґіфт",
     "jemanden auf die Palme bringen"
   ],
-  "last_updated": "2026-12-26T18:16:45.861189",
+  "last_updated": "2026-12-26T20:00:25.890055",
   "history": [
     {
       "date": "2026-10-13",
@@ -2472,6 +2472,12 @@
       "type": "dialogue",
       "location": "У секонд-хенді / Im Second-Hand-Laden",
       "topic": "Питання про можливість оплати карткою"
+    },
+    {
+      "date": "2026-12-26 20:00",
+      "type": "musterbrief",
+      "topic": "Повідомлення про хворобу працівника / Krankmeldung",
+      "situation": "Використовується для своєчасного та офіційного повідомлення роботодавця про непрацездатність через хворобу в перший день відсутності."
     }
   ],
   "used_phrases": [
@@ -2669,7 +2675,8 @@
     "Запит на прийом до відомства у справах громадян / Terminanfrage im Bürgeramt",
     "Зміна банківських реквізитів / Mitteilung über neue Bankverbindung",
     "Повідомлення про зміну адреси проживання / Mitteilung über die neue Anschrift",
-    "Повідомлення про поважну відсутність дитини в школі / Entschuldigung für das Schulkind"
+    "Повідомлення про поважну відсутність дитини в школі / Entschuldigung für das Schulkind",
+    "Повідомлення про хворобу працівника / Krankmeldung"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

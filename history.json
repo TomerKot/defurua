@@ -61,7 +61,7 @@
     "дас Ґіфт",
     "jemanden auf die Palme bringen"
   ],
-  "last_updated": "2026-12-26T15:14:03.537053",
+  "last_updated": "2026-12-26T16:47:53.948036",
   "history": [
     {
       "date": "2026-10-13",
@@ -2460,6 +2460,12 @@
       "type": "afternoon_phrase",
       "phrase": "Einen schönen Tag noch!",
       "translation": "Гарного вам дня!"
+    },
+    {
+      "date": "2026-12-26 16:47",
+      "type": "mistake",
+      "topic": "«Дякувати» комусь: danken für vs. danken",
+      "correct_phrase": "✅ Ich danke dir. (або Ich danke Ihnen.)"
     }
   ],
   "used_phrases": [
@@ -2719,7 +2725,8 @@
     "«Сумувати» за кимось: vermissen vs. sich sehnen",
     "«Витрачати» час чи гроші: verbringen vs. ausgeben",
     "«Фотографувати» чи «робити знімок»: fotografieren vs. ein Foto machen",
-    "«Чекати» на когось: warten vs. erwarten"
+    "«Чекати» на когось: warten vs. erwarten",
+    "«Дякувати» комусь: danken für vs. danken"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

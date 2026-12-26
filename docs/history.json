@@ -61,7 +61,7 @@
     "дас Ґіфт",
     "jemanden auf die Palme bringen"
   ],
-  "last_updated": "2026-12-26T12:50:05.519886",
+  "last_updated": "2026-12-26T15:14:03.537053",
   "history": [
     {
       "date": "2026-10-13",
@@ -2454,6 +2454,12 @@
       "word": "jemanden auf die Palme bringen",
       "translation": "водити когось до білого каліття, дратувати",
       "rubric": "Ідіоми та менталітет (Redewendungen & Kultur)"
+    },
+    {
+      "date": "2026-12-26 15:14",
+      "type": "afternoon_phrase",
+      "phrase": "Einen schönen Tag noch!",
+      "translation": "Гарного вам дня!"
     }
   ],
   "used_phrases": [
@@ -2513,7 +2519,8 @@
     "Macht zusammen fünf Euro",
     "Schön wär's!",
     "Macht macht Arbeit!",
-    "Schönen Feierabend noch!"
+    "Schönen Feierabend noch!",
+    "Einen schönen Tag noch!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

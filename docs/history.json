@@ -61,7 +61,7 @@
     "дас Ґіфт",
     "jemanden auf die Palme bringen"
   ],
-  "last_updated": "2026-12-26T16:47:53.948036",
+  "last_updated": "2026-12-26T18:16:45.861189",
   "history": [
     {
       "date": "2026-10-13",
@@ -2466,6 +2466,12 @@
       "type": "mistake",
       "topic": "«Дякувати» комусь: danken für vs. danken",
       "correct_phrase": "✅ Ich danke dir. (або Ich danke Ihnen.)"
+    },
+    {
+      "date": "2026-12-26 18:16",
+      "type": "dialogue",
+      "location": "У секонд-хенді / Im Second-Hand-Laden",
+      "topic": "Питання про можливість оплати карткою"
     }
   ],
   "used_phrases": [

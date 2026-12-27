@@ -62,7 +62,7 @@
     "jemanden auf die Palme bringen",
     "дер Умвеґ"
   ],
-  "last_updated": "2026-12-27T15:37:11.656530",
+  "last_updated": "2026-12-27T17:18:09.059486",
   "history": [
     {
       "date": "2026-10-13",
@@ -2498,6 +2498,12 @@
       "type": "afternoon_phrase",
       "phrase": "Wie spät ist es?",
       "translation": "Котра година?"
+    },
+    {
+      "date": "2026-12-27 17:18",
+      "type": "mistake",
+      "topic": "«Відвідувати» курс чи «ходити» на нього: besuchen vs. gehen",
+      "correct_phrase": "✅ Ich besuche einen Sprachkurs."
     }
   ],
   "used_phrases": [
@@ -2761,7 +2767,8 @@
     "«Витрачати» час чи гроші: verbringen vs. ausgeben",
     "«Фотографувати» чи «робити знімок»: fotografieren vs. ein Foto machen",
     "«Чекати» на когось: warten vs. erwarten",
-    "«Дякувати» комусь: danken für vs. danken"
+    "«Дякувати» комусь: danken für vs. danken",
+    "«Відвідувати» курс чи «ходити» на нього: besuchen vs. gehen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

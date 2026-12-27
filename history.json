@@ -59,9 +59,10 @@
     "ді Логнабрехнунґ",
     "der Ohrwurm",
     "дас Ґіфт",
-    "jemanden auf die Palme bringen"
+    "jemanden auf die Palme bringen",
+    "дер Умвеґ"
   ],
-  "last_updated": "2026-12-26T22:22:14.159229",
+  "last_updated": "2026-12-27T13:00:17.934008",
   "history": [
     {
       "date": "2026-10-13",
@@ -2484,6 +2485,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Як правильно запитати німецькою: «До вокзалу далеко?»",
       "topic": "Функція займенника es у виразах відстані"
+    },
+    {
+      "date": "2026-12-27 13:00",
+      "type": "morning_word",
+      "word": "der Umweg (-e)",
+      "translation": "об'їзд, манівці, довший шлях",
+      "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
     }
   ],
   "used_phrases": [

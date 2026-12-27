@@ -62,7 +62,7 @@
     "jemanden auf die Palme bringen",
     "дер Умвеґ"
   ],
-  "last_updated": "2026-12-27T17:18:09.059486",
+  "last_updated": "2026-12-27T18:33:17.552567",
   "history": [
     {
       "date": "2026-10-13",
@@ -2504,6 +2504,12 @@
       "type": "mistake",
       "topic": "«Відвідувати» курс чи «ходити» на нього: besuchen vs. gehen",
       "correct_phrase": "✅ Ich besuche einen Sprachkurs."
+    },
+    {
+      "date": "2026-12-27 18:33",
+      "type": "dialogue",
+      "location": "У ремонтній майстерні взуття / Beim Schuster",
+      "topic": "Решта взуття в ремонт"
     }
   ],
   "used_phrases": [

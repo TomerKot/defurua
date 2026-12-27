@@ -62,7 +62,7 @@
     "jemanden auf die Palme bringen",
     "дер Умвеґ"
   ],
-  "last_updated": "2026-12-27T13:00:17.934008",
+  "last_updated": "2026-12-27T15:37:11.656530",
   "history": [
     {
       "date": "2026-10-13",
@@ -2492,6 +2492,12 @@
       "word": "der Umweg (-e)",
       "translation": "об'їзд, манівці, довший шлях",
       "rubric": "Практика та міні-тест (Quiz & Wiederholung)"
+    },
+    {
+      "date": "2026-12-27 15:37",
+      "type": "afternoon_phrase",
+      "phrase": "Wie spät ist es?",
+      "translation": "Котра година?"
     }
   ],
   "used_phrases": [
@@ -2552,7 +2558,8 @@
     "Schön wär's!",
     "Macht macht Arbeit!",
     "Schönen Feierabend noch!",
-    "Einen schönen Tag noch!"
+    "Einen schönen Tag noch!",
+    "Wie spät ist es?"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

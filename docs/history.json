@@ -60,9 +60,10 @@
     "der Ohrwurm",
     "дас Ґіфт",
     "jemanden auf die Palme bringen",
-    "дер Умвеґ"
+    "дер Умвеґ",
+    "дер Ка́сенбон"
   ],
-  "last_updated": "2026-12-27T22:37:31.105508",
+  "last_updated": "2026-12-28T16:17:03.950354",
   "history": [
     {
       "date": "2026-10-13",
@@ -2522,6 +2523,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Яка правильна множина слова das Auto (автомобіль) у німецькій мові?",
       "topic": "Множина іменників на -s"
+    },
+    {
+      "date": "2026-12-28 16:17",
+      "type": "morning_word",
+      "word": "der Kassenbon, -s",
+      "translation": "касовий чек",
+      "rubric": "Побут та щоденне життя (Alltag)"
     }
   ],
   "used_phrases": [

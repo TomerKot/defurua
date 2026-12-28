@@ -63,7 +63,7 @@
     "дер Умвеґ",
     "дер Ка́сенбон"
   ],
-  "last_updated": "2026-12-28T19:24:43.874867",
+  "last_updated": "2026-12-28T21:24:21.292152",
   "history": [
     {
       "date": "2026-10-13",
@@ -2536,6 +2536,12 @@
       "type": "afternoon_phrase",
       "phrase": "Ausgezeichnet!",
       "translation": "Чудово! / Прекрасно!"
+    },
+    {
+      "date": "2026-12-28 21:24",
+      "type": "mistake",
+      "topic": "«Переживати» чи «хвилюватися»: überleben vs. sich sorgen",
+      "correct_phrase": "✅ Ich mache mir Sorgen vor der Prüfung / Ich bin nervös."
     }
   ],
   "used_phrases": [
@@ -2803,7 +2809,8 @@
     "«Фотографувати» чи «робити знімок»: fotografieren vs. ein Foto machen",
     "«Чекати» на когось: warten vs. erwarten",
     "«Дякувати» комусь: danken für vs. danken",
-    "«Відвідувати» курс чи «ходити» на нього: besuchen vs. gehen"
+    "«Відвідувати» курс чи «ходити» на нього: besuchen vs. gehen",
+    "«Переживати» чи «хвилюватися»: überleben vs. sich sorgen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

@@ -63,7 +63,7 @@
     "дер Умвеґ",
     "дер Ка́сенбон"
   ],
-  "last_updated": "2026-12-28T16:17:03.950354",
+  "last_updated": "2026-12-28T19:24:43.874867",
   "history": [
     {
       "date": "2026-10-13",
@@ -2530,6 +2530,12 @@
       "word": "der Kassenbon, -s",
       "translation": "касовий чек",
       "rubric": "Побут та щоденне життя (Alltag)"
+    },
+    {
+      "date": "2026-12-28 19:24",
+      "type": "afternoon_phrase",
+      "phrase": "Ausgezeichnet!",
+      "translation": "Чудово! / Прекрасно!"
     }
   ],
   "used_phrases": [
@@ -2591,7 +2597,8 @@
     "Macht macht Arbeit!",
     "Schönen Feierabend noch!",
     "Einen schönen Tag noch!",
-    "Wie spät ist es?"
+    "Wie spät ist es?",
+    "Ausgezeichnet!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

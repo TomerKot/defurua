@@ -64,7 +64,7 @@
     "дер Ка́сенбон",
     "der Fahrstuhl"
   ],
-  "last_updated": "2026-12-29T14:53:39.938296",
+  "last_updated": "2026-12-29T16:45:30.834167",
   "history": [
     {
       "date": "2026-10-13",
@@ -2568,6 +2568,12 @@
       "word": "der Fahrstuhl (die Fahrstühle)",
       "translation": "ліфт",
       "rubric": "Граматика без нудоти (Grammatik)"
+    },
+    {
+      "date": "2026-12-29 16:45",
+      "type": "afternoon_phrase",
+      "phrase": "Immer mit der Ruhe!",
+      "translation": "Тільки без паніки! / Не поспішай!"
     }
   ],
   "used_phrases": [
@@ -2630,7 +2636,8 @@
     "Schönen Feierabend noch!",
     "Einen schönen Tag noch!",
     "Wie spät ist es?",
-    "Ausgezeichnet!"
+    "Ausgezeichnet!",
+    "Immer mit der Ruhe!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

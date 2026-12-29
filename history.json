@@ -61,9 +61,10 @@
     "дас Ґіфт",
     "jemanden auf die Palme bringen",
     "дер Умвеґ",
-    "дер Ка́сенбон"
+    "дер Ка́сенбон",
+    "der Fahrstuhl"
   ],
-  "last_updated": "2026-12-29T02:04:56.393072",
+  "last_updated": "2026-12-29T14:53:39.938296",
   "history": [
     {
       "date": "2026-10-13",
@@ -2560,6 +2561,13 @@
       "type": "evening_quiz",
       "question": "🇩🇪 Яке словосполучення з дієсловом «nehmen» означає «брати участь»?",
       "topic": "Словосполучення з дієсловом nehmen"
+    },
+    {
+      "date": "2026-12-29 14:53",
+      "type": "morning_word",
+      "word": "der Fahrstuhl (die Fahrstühle)",
+      "translation": "ліфт",
+      "rubric": "Граматика без нудоти (Grammatik)"
     }
   ],
   "used_phrases": [

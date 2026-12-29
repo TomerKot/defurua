@@ -64,7 +64,7 @@
     "дер Ка́сенбон",
     "der Fahrstuhl"
   ],
-  "last_updated": "2026-12-29T18:38:30.309229",
+  "last_updated": "2026-12-29T20:56:16.201465",
   "history": [
     {
       "date": "2026-10-13",
@@ -2580,6 +2580,12 @@
       "type": "mistake",
       "topic": "«Займатися» чи «працювати» з кимось: beschäftigen vs. arbeiten",
       "correct_phrase": "✅ Ich arbeite mit meinem Kollegen."
+    },
+    {
+      "date": "2026-12-29 20:56",
+      "type": "dialogue",
+      "location": "У пастуха або фермера / Auf dem Bauernhof",
+      "topic": "Купівля свіжих яєць та молока напряму з ферми"
     }
   ],
   "used_phrases": [
@@ -2885,6 +2891,7 @@
     "У під'їзді / Im Treppenhaus",
     "У слюсаря або майстерні з виготовлення ключів / Beim Schlüsseldienst",
     "На пошті Deutsche Post / DHL",
-    "На дитячому майданчику / Auf dem Spielplatz"
+    "На дитячому майданчику / Auf dem Spielplatz",
+    "У пастуха або фермера / Auf dem Bauernhof"
   ]
 }

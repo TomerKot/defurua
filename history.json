@@ -64,7 +64,7 @@
     "дер Ка́сенбон",
     "der Fahrstuhl"
   ],
-  "last_updated": "2026-12-29T16:45:30.834167",
+  "last_updated": "2026-12-29T18:38:30.309229",
   "history": [
     {
       "date": "2026-10-13",
@@ -2574,6 +2574,12 @@
       "type": "afternoon_phrase",
       "phrase": "Immer mit der Ruhe!",
       "translation": "Тільки без паніки! / Не поспішай!"
+    },
+    {
+      "date": "2026-12-29 18:38",
+      "type": "mistake",
+      "topic": "«Займатися» чи «працювати» з кимось: beschäftigen vs. arbeiten",
+      "correct_phrase": "✅ Ich arbeite mit meinem Kollegen."
     }
   ],
   "used_phrases": [
@@ -2845,7 +2851,8 @@
     "«Чекати» на когось: warten vs. erwarten",
     "«Дякувати» комусь: danken für vs. danken",
     "«Відвідувати» курс чи «ходити» на нього: besuchen vs. gehen",
-    "«Переживати» чи «хвилюватися»: überleben vs. sich sorgen"
+    "«Переживати» чи «хвилюватися»: überleben vs. sich sorgen",
+    "«Займатися» чи «працювати» з кимось: beschäftigen vs. arbeiten"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

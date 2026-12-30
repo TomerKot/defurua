@@ -65,7 +65,7 @@
     "der Fahrstuhl",
     "дер Арбайтгебер"
   ],
-  "last_updated": "2026-12-30T14:01:47.340083",
+  "last_updated": "2026-12-30T16:29:33.651171",
   "history": [
     {
       "date": "2026-10-13",
@@ -2594,6 +2594,12 @@
       "word": "der Arbeitgeber, -",
       "translation": "роботодавець",
       "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
+    },
+    {
+      "date": "2026-12-30 16:29",
+      "type": "afternoon_phrase",
+      "phrase": "Schade um die Mühe!",
+      "translation": "Шкода витрачених зусиль!"
     }
   ],
   "used_phrases": [
@@ -2657,7 +2663,8 @@
     "Einen schönen Tag noch!",
     "Wie spät ist es?",
     "Ausgezeichnet!",
-    "Immer mit der Ruhe!"
+    "Immer mit der Ruhe!",
+    "Schade um die Mühe!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

@@ -65,7 +65,7 @@
     "der Fahrstuhl",
     "дер Арбайтгебер"
   ],
-  "last_updated": "2026-12-30T16:29:33.651171",
+  "last_updated": "2026-12-30T18:19:46.747073",
   "history": [
     {
       "date": "2026-10-13",
@@ -2600,6 +2600,12 @@
       "type": "afternoon_phrase",
       "phrase": "Schade um die Mühe!",
       "translation": "Шкода витрачених зусиль!"
+    },
+    {
+      "date": "2026-12-30 18:19",
+      "type": "mistake",
+      "topic": "«Вірити» комусь: glauben vs. vertrauen",
+      "correct_phrase": "✅ Ich glaube dir (я тобі вірю / довіряю у значенні 'вірю словам'), але для глибокої довіри краще vertrauen"
     }
   ],
   "used_phrases": [
@@ -2873,7 +2879,8 @@
     "«Дякувати» комусь: danken für vs. danken",
     "«Відвідувати» курс чи «ходити» на нього: besuchen vs. gehen",
     "«Переживати» чи «хвилюватися»: überleben vs. sich sorgen",
-    "«Займатися» чи «працювати» з кимось: beschäftigen vs. arbeiten"
+    "«Займатися» чи «працювати» з кимось: beschäftigen vs. arbeiten",
+    "«Вірити» комусь: glauben vs. vertrauen"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

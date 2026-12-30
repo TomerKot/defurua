@@ -65,7 +65,7 @@
     "der Fahrstuhl",
     "дер Арбайтгебер"
   ],
-  "last_updated": "2026-12-30T18:19:46.747073",
+  "last_updated": "2026-12-30T20:23:46.701306",
   "history": [
     {
       "date": "2026-10-13",
@@ -2606,6 +2606,12 @@
       "type": "mistake",
       "topic": "«Вірити» комусь: glauben vs. vertrauen",
       "correct_phrase": "✅ Ich glaube dir (я тобі вірю / довіряю у значенні 'вірю словам'), але для глибокої довіри краще vertrauen"
+    },
+    {
+      "date": "2026-12-30 20:23",
+      "type": "dialogue",
+      "location": "У громадському транспорті / Im Zug / Bus",
+      "topic": "Запит про зупинку та перевірку розкладу руху"
     }
   ],
   "used_phrases": [

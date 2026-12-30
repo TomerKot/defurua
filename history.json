@@ -62,9 +62,10 @@
     "jemanden auf die Palme bringen",
     "дер Умвеґ",
     "дер Ка́сенбон",
-    "der Fahrstuhl"
+    "der Fahrstuhl",
+    "дер Арбайтгебер"
   ],
-  "last_updated": "2026-12-29T20:56:16.201465",
+  "last_updated": "2026-12-30T14:01:47.340083",
   "history": [
     {
       "date": "2026-10-13",
@@ -2586,6 +2587,13 @@
       "type": "dialogue",
       "location": "У пастуха або фермера / Auf dem Bauernhof",
       "topic": "Купівля свіжих яєць та молока напряму з ферми"
+    },
+    {
+      "date": "2026-12-30 14:01",
+      "type": "morning_word",
+      "word": "der Arbeitgeber, -",
+      "translation": "роботодавець",
+      "rubric": "Робота та бюрократія (Bürokratie & Beruf)"
     }
   ],
   "used_phrases": [

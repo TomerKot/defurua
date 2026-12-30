@@ -65,7 +65,7 @@
     "der Fahrstuhl",
     "дер Арбайтгебер"
   ],
-  "last_updated": "2026-12-30T20:23:46.701306",
+  "last_updated": "2026-12-30T21:57:19.486844",
   "history": [
     {
       "date": "2026-10-13",
@@ -2612,6 +2612,12 @@
       "type": "dialogue",
       "location": "У громадському транспорті / Im Zug / Bus",
       "topic": "Запит про зупинку та перевірку розкладу руху"
+    },
+    {
+      "date": "2026-12-30 21:57",
+      "type": "musterbrief",
+      "topic": "Запит на отримання довідки про судимість для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde",
+      "situation": "Використовується для звернення до відомства у справах громадян (Bürgeramt) з метою оформлення довідки про відсутність судимості, яка необхідна для прийняття на роботу в державну чи приватну установу."
     }
   ],
   "used_phrases": [
@@ -2819,7 +2825,8 @@
     "Повідомлення про поважну відсутність дитини в школі / Entschuldigung für das Schulkind",
     "Повідомлення про хворобу працівника / Krankmeldung",
     "Запит на продовження терміну подання документів / Fristverlängerung",
-    "Запит на розстрочення боргу за рахунок від адвоката / Ratenzahlung für Anwaltskosten"
+    "Запит на розстрочення боргу за рахунок від адвоката / Ratenzahlung für Anwaltskosten",
+    "Запит на отримання довідки про судимість для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

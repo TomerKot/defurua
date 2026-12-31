@@ -66,7 +66,7 @@
     "дер Арбайтгебер",
     "der Kaffeetrinsch"
   ],
-  "last_updated": "2026-12-31T21:47:38.372622",
+  "last_updated": "2026-12-31T23:52:11.376996",
   "history": [
     {
       "date": "2026-10-13",
@@ -2656,6 +2656,12 @@
       "type": "musterbrief",
       "topic": "Розірвання договору з фітнес-клубом / Kündigung des Fitnessstudio-Vertrags",
       "situation": "Використовується для своєчасного розірвання або скасування членства у фітнес-клубі з дотриманням термінів попередження."
+    },
+    {
+      "date": "2026-12-31 23:52",
+      "type": "evening_quiz",
+      "question": "🇩🇪 Обери правильну форму займенника в знахідному відмінку (Akkusativ): Ich habe heute ... gesehen.",
+      "topic": "Вживання займенників jevigen та jemanden"
     }
   ],
   "used_phrases": [
@@ -2801,7 +2807,8 @@
     "Функція займенника es у виразах відстані",
     "Множина іменників на -s",
     "Словосполучення з дієсловом nehmen",
-    "Функціональне дієслово bleiben у Perfekt"
+    "Функціональне дієслово bleiben у Perfekt",
+    "Вживання займенників jevigen та jemanden"
   ],
   "used_letters": [
     "Розірвання договору (Kündigung des Vertrags)",

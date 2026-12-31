@@ -66,7 +66,7 @@
     "дер Арбайтгебер",
     "der Kaffeetrinsch"
   ],
-  "last_updated": "2026-12-31T20:39:29.303574",
+  "last_updated": "2026-12-31T21:47:38.372622",
   "history": [
     {
       "date": "2026-10-13",
@@ -2650,6 +2650,12 @@
       "type": "dialogue",
       "location": "У секонд-хенді / Im Second-Hand-Laden",
       "topic": "Питання про можливість оплати карткою за вживану куртку"
+    },
+    {
+      "date": "2026-12-31 21:47",
+      "type": "musterbrief",
+      "topic": "Розірвання договору з фітнес-клубом / Kündigung des Fitnessstudio-Vertrags",
+      "situation": "Використовується для своєчасного розірвання або скасування членства у фітнес-клубі з дотриманням термінів попередження."
     }
   ],
   "used_phrases": [
@@ -2860,7 +2866,8 @@
     "Повідомлення про хворобу працівника / Krankmeldung",
     "Запит на продовження терміну подання документів / Fristverlängerung",
     "Запит на розстрочення боргу за рахунок від адвоката / Ratenzahlung für Anwaltskosten",
-    "Запит на отримання довідки про судимість для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde"
+    "Запит на отримання довідки про судимість для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde",
+    "Розірвання договору з фітнес-клубом / Kündigung des Fitnessstudio-Vertrags"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

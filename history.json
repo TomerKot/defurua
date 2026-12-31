@@ -66,7 +66,7 @@
     "дер Арбайтгебер",
     "der Kaffeetrinsch"
   ],
-  "last_updated": "2026-12-31T16:42:54.443603",
+  "last_updated": "2026-12-31T18:29:56.732461",
   "history": [
     {
       "date": "2026-10-13",
@@ -2638,6 +2638,12 @@
       "type": "afternoon_phrase",
       "phrase": "Macht macht müde Männer munter",
       "translation": "Влада додає сил / Гроші роблять дива"
+    },
+    {
+      "date": "2026-12-31 18:29",
+      "type": "mistake",
+      "topic": "«Робити помилки» чи «зберігати помилки»: machen vs. tun",
+      "correct_phrase": "✅ Ich mache einen Fehler."
     }
   ],
   "used_phrases": [
@@ -2915,7 +2921,8 @@
     "«Відвідувати» курс чи «ходити» на нього: besuchen vs. gehen",
     "«Переживати» чи «хвилюватися»: überleben vs. sich sorgen",
     "«Займатися» чи «працювати» з кимось: beschäftigen vs. arbeiten",
-    "«Вірити» комусь: glauben vs. vertrauen"
+    "«Вірити» комусь: glauben vs. vertrauen",
+    "«Робити помилки» чи «зберігати помилки»: machen vs. tun"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

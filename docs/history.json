@@ -66,7 +66,7 @@
     "дер Арбайтгебер",
     "der Kaffeetrinsch"
   ],
-  "last_updated": "2026-12-31T14:17:35.122266",
+  "last_updated": "2026-12-31T16:42:54.443603",
   "history": [
     {
       "date": "2026-10-13",
@@ -2632,6 +2632,12 @@
       "word": "der Kaffeetrinsch / Bockwurst",
       "translation": "перерва на каву",
       "rubric": "Розмовна мова та сленг (Umgangssprache)"
+    },
+    {
+      "date": "2026-12-31 16:42",
+      "type": "afternoon_phrase",
+      "phrase": "Macht macht müde Männer munter",
+      "translation": "Влада додає сил / Гроші роблять дива"
     }
   ],
   "used_phrases": [
@@ -2696,7 +2702,8 @@
     "Wie spät ist es?",
     "Ausgezeichnet!",
     "Immer mit der Ruhe!",
-    "Schade um die Mühe!"
+    "Schade um die Mühe!",
+    "Macht macht müde Männer munter"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

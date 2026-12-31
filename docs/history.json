@@ -66,7 +66,7 @@
     "дер Арбайтгебер",
     "der Kaffeetrinsch"
   ],
-  "last_updated": "2026-12-31T18:29:56.732461",
+  "last_updated": "2026-12-31T20:39:29.303574",
   "history": [
     {
       "date": "2026-10-13",
@@ -2644,6 +2644,12 @@
       "type": "mistake",
       "topic": "«Робити помилки» чи «зберігати помилки»: machen vs. tun",
       "correct_phrase": "✅ Ich mache einen Fehler."
+    },
+    {
+      "date": "2026-12-31 20:39",
+      "type": "dialogue",
+      "location": "У секонд-хенді / Im Second-Hand-Laden",
+      "topic": "Питання про можливість оплати карткою за вживану куртку"
     }
   ],
   "used_phrases": [

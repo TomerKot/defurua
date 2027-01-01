@@ -67,7 +67,7 @@
     "der Kaffeetrinsch",
     "kennen vs wissen"
   ],
-  "last_updated": "2027-01-01T18:46:08.224036",
+  "last_updated": "2027-01-01T20:58:26.795565",
   "history": [
     {
       "date": "2026-10-13",
@@ -2682,6 +2682,12 @@
       "type": "mistake",
       "topic": "«Дякувати» чи «висловлювати подяку»: danken vs. sich bedanken",
       "correct_phrase": "✅ Ich bedanke mich für das Geschenk."
+    },
+    {
+      "date": "2027-01-01 20:58",
+      "type": "dialogue",
+      "location": "На приймалові у ветеринара / In der Tierarztpraxis",
+      "topic": "Запис на плановий огляд та щеплення для собаки"
     }
   ],
   "used_phrases": [
@@ -2998,6 +3004,7 @@
     "У слюсаря або майстерні з виготовлення ключів / Beim Schlüsseldienst",
     "На пошті Deutsche Post / DHL",
     "На дитячому майданчику / Auf dem Spielplatz",
-    "У пастуха або фермера / Auf dem Bauernhof"
+    "У пастуха або фермера / Auf dem Bauernhof",
+    "На приймалові у ветеринара / In der Tierarztpraxis"
   ]
 }

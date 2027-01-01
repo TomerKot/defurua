@@ -67,7 +67,7 @@
     "der Kaffeetrinsch",
     "kennen vs wissen"
   ],
-  "last_updated": "2027-01-01T20:58:26.795565",
+  "last_updated": "2027-01-01T22:05:04.179913",
   "history": [
     {
       "date": "2026-10-13",
@@ -2688,6 +2688,12 @@
       "type": "dialogue",
       "location": "На приймалові у ветеринара / In der Tierarztpraxis",
       "topic": "Запис на плановий огляд та щеплення для собаки"
+    },
+    {
+      "date": "2027-01-01 22:05",
+      "type": "musterbrief",
+      "topic": "Розірвання договору страхування правової допомоги / Kündigung der Rechtsschutzversicherung",
+      "situation": "Використовується для дострокового або своєчасного розірвання договору добровільного страхування правової допомоги (Rechtsschutzversicherung)."
     }
   ],
   "used_phrases": [
@@ -2901,7 +2907,8 @@
     "Запит на продовження терміну подання документів / Fristverlängerung",
     "Запит на розстрочення боргу за рахунок від адвоката / Ratenzahlung für Anwaltskosten",
     "Запит на отримання довідки про судимість для працевлаштування / Antrag auf Erteilung eines polizeilichen Führungszeugnisses zur Vorlage bei einer Behörde",
-    "Розірвання договору з фітнес-клубом / Kündigung des Fitnessstudio-Vertrags"
+    "Розірвання договору з фітнес-клубом / Kündigung des Fitnessstudio-Vertrags",
+    "Розірвання договору страхування правової допомоги / Kündigung der Rechtsschutzversicherung"
   ],
   "used_mistakes": [
     "«Знати» людину чи факт: kennen чи wissen?",

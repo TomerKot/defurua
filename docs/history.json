@@ -67,7 +67,7 @@
     "der Kaffeetrinsch",
     "kennen vs wissen"
   ],
-  "last_updated": "2027-01-01T16:54:16.302714",
+  "last_updated": "2027-01-01T18:46:08.224036",
   "history": [
     {
       "date": "2026-10-13",
@@ -2676,6 +2676,12 @@
       "type": "afternoon_phrase",
       "phrase": "Schön Sie zu sehen!",
       "translation": "Радий(-а) вас бачити!"
+    },
+    {
+      "date": "2027-01-01 18:46",
+      "type": "mistake",
+      "topic": "«Дякувати» чи «висловлювати подяку»: danken vs. sich bedanken",
+      "correct_phrase": "✅ Ich bedanke mich für das Geschenk."
     }
   ],
   "used_phrases": [
@@ -2957,7 +2963,8 @@
     "«Переживати» чи «хвилюватися»: überleben vs. sich sorgen",
     "«Займатися» чи «працювати» з кимось: beschäftigen vs. arbeiten",
     "«Вірити» комусь: glauben vs. vertrauen",
-    "«Робити помилки» чи «зберігати помилки»: machen vs. tun"
+    "«Робити помилки» чи «зберігати помилки»: machen vs. tun",
+    "«Дякувати» чи «висловлювати подяку»: danken vs. sich bedanken"
   ],
   "used_dialogues": [
     "У пекарні / In der Bäckerei",

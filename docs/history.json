@@ -67,7 +67,7 @@
     "der Kaffeetrinsch",
     "kennen vs wissen"
   ],
-  "last_updated": "2027-01-01T14:50:34.679378",
+  "last_updated": "2027-01-01T16:54:16.302714",
   "history": [
     {
       "date": "2026-10-13",
@@ -2670,6 +2670,12 @@
       "word": "kennen vs wissen",
       "translation": "знати (когось/щось) та знати (факт/інформацію)",
       "rubric": "Типові помилки українців (Typische Fehler)"
+    },
+    {
+      "date": "2027-01-01 16:54",
+      "type": "afternoon_phrase",
+      "phrase": "Schön Sie zu sehen!",
+      "translation": "Радий(-а) вас бачити!"
     }
   ],
   "used_phrases": [
@@ -2735,7 +2741,8 @@
     "Ausgezeichnet!",
     "Immer mit der Ruhe!",
     "Schade um die Mühe!",
-    "Macht macht müde Männer munter"
+    "Macht macht müde Männer munter",
+    "Schön Sie zu sehen!"
   ],
   "used_quizzes": [
     "Керування дієслів у німецькій",

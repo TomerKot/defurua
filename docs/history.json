@@ -67,7 +67,7 @@
     "der Kaffeetrinsch",
     "kennen vs wissen"
   ],
-  "last_updated": "2027-01-01T22:05:04.179913",
+  "last_updated": "2027-01-02T00:03:43.250541",
   "history": [
     {
       "date": "2026-10-13",
@@ -2694,6 +2694,12 @@
       "type": "musterbrief",
       "topic": "Розірвання договору страхування правової допомоги / Kündigung der Rechtsschutzversicherung",
       "situation": "Використовується для дострокового або своєчасного розірвання договору добровільного страхування правової допомоги (Rechtsschutzversicherung)."
+    },
+    {
+      "date": "2027-01-02 00:03",
+      "type": "evening_quiz",
+      "question": "🇩🇪 Який займенник потрібно використати в безособовому реченні для опису погоди: «... regnet heute stark»?",
+      "topic": "Використання займенника es у безособових реченнях"
     }
   ],
   "used_phrases": [
@@ -2841,7 +2847,8 @@
     "Множина іменників на -s",
     "Словосполучення з дієсловом nehmen",
     "Функціональне дієслово bleiben у Perfekt",
-    "Вживання займенників jevigen та jemanden"
+    "Вживання займенників jevigen та jemanden",
+    "Використання займенника es у безособових реченнях"
   ],
   "used_letters": [
     "Розірвання договору (Kündigung des Vertrags)",
